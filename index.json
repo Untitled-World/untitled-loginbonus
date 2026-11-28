@@ -1,0 +1,3133 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-loginbonus",
+  "kind": "loginbonus",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-11-28T14:12:40.184062+00:00",
+  "bundleCount": 141,
+  "fileCount": 284,
+  "totalBytes": 960840144,
+  "files": [
+    {
+      "path": "additional_asset/add_5th_praise_login_01/bgm/BGM_LOGIN_PRAISE.wav",
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_01/bgm",
+      "sha256": "6f0bc4afa74f073c83202223ed3026362740132638fe2ef76dfd67f62062f2f8",
+      "size": 5687652,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "additional_asset/add_5th_praise_login_01/voice/add_5th_praise_login_01.wav",
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_01/voice",
+      "sha256": "0050b4556ae3176766eed620a71b7631fa95f371a0c5d8e2f836d83f97d86ee7",
+      "size": 133874,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "additional_asset/add_5th_praise_login_02/bgm/BGM_LOGIN_PRAISE.wav",
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_02/bgm",
+      "sha256": "6f0bc4afa74f073c83202223ed3026362740132638fe2ef76dfd67f62062f2f8",
+      "size": 5687652,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "additional_asset/add_5th_praise_login_02/voice/add_5th_praise_login_02.wav",
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_02/voice",
+      "sha256": "2ed260c43719e177df6f09a1ff362a5bd2c27cab3b6c311a796d59fa1a3ecfc1",
+      "size": 190812,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "additional_asset/add_5th_praise_login_03/bgm/BGM_LOGIN_PRAISE.wav",
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_03/bgm",
+      "sha256": "6f0bc4afa74f073c83202223ed3026362740132638fe2ef76dfd67f62062f2f8",
+      "size": 5687652,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "additional_asset/add_5th_praise_login_03/voice/add_5th_praise_login_03.wav",
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_03/voice",
+      "sha256": "28a29a5a21d7587d6d1b9217be5a54b3f9acd9926b5b3d6c5a0433ce9f0a4056",
+      "size": 200632,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "additional_asset/add_5th_praise_login_04/bgm/BGM_LOGIN_PRAISE.wav",
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_04/bgm",
+      "sha256": "6f0bc4afa74f073c83202223ed3026362740132638fe2ef76dfd67f62062f2f8",
+      "size": 5687652,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "additional_asset/add_5th_praise_login_04/voice/add_5th_praise_login_04.wav",
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_04/voice",
+      "sha256": "3ab0b287d2ca5fc4ab8080e023c849d55da1da16342858b43d8a1f81582b7358",
+      "size": 178198,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "additional_asset/add_5th_praise_login_05/bgm/BGM_LOGIN_PRAISE.wav",
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_05/bgm",
+      "sha256": "6f0bc4afa74f073c83202223ed3026362740132638fe2ef76dfd67f62062f2f8",
+      "size": 5687652,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "additional_asset/add_5th_praise_login_05/voice/add_5th_praise_login_05.wav",
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_05/voice",
+      "sha256": "8e4642123cdbb0d7b4ed6458056ad391fd684ff7423c52adae2f5e5f2b15da0f",
+      "size": 231872,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "additional_asset/add_5th_praise_login_06/bgm/BGM_LOGIN_PRAISE.wav",
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_06/bgm",
+      "sha256": "6f0bc4afa74f073c83202223ed3026362740132638fe2ef76dfd67f62062f2f8",
+      "size": 5687652,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "additional_asset/add_5th_praise_login_06/voice/add_5th_praise_login_06.wav",
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_06/voice",
+      "sha256": "571d7eb090a3cb45696ebc39673be007047032ec2dc3313151b7fdb190a9fefc",
+      "size": 243798,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "additional_asset/add_5th_praise_login_07/bgm/BGM_LOGIN_PRAISE.wav",
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_07/bgm",
+      "sha256": "6f0bc4afa74f073c83202223ed3026362740132638fe2ef76dfd67f62062f2f8",
+      "size": 5687652,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "additional_asset/add_5th_praise_login_07/voice/add_5th_praise_login_07.wav",
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_07/voice",
+      "sha256": "23f5ebf7593df4d748c96b34973b91b8a30de33beb65e37280f37293fe7ae9f9",
+      "size": 272774,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "beginner/bg.png",
+      "bundleName": "loginbonus/beginner",
+      "sha256": "fcf9cd719646520a66f970de17c8587eadb79e1f99d330ba59287a66c8bf64f0",
+      "size": 4219097,
+      "width": 2520,
+      "height": 1440
+    },
+    {
+      "path": "beginner/bg-2.png",
+      "bundleName": "loginbonus/beginner",
+      "sha256": "fcf9cd719646520a66f970de17c8587eadb79e1f99d330ba59287a66c8bf64f0",
+      "size": 4219097,
+      "width": 2520,
+      "height": 1440
+    },
+    {
+      "path": "event/4-5th_anniversary/bg.png",
+      "bundleName": "loginbonus/event/4-5th_anniversary",
+      "sha256": "75bf680cb7ebcd9aee3428c09415f3d5b89fd3debb3f079a0fbf34a4279bd64e",
+      "size": 3571258,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/4-5th_anniversary/bg-2.png",
+      "bundleName": "loginbonus/event/4-5th_anniversary",
+      "sha256": "75bf680cb7ebcd9aee3428c09415f3d5b89fd3debb3f079a0fbf34a4279bd64e",
+      "size": 3571258,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/4-5th_pre_anniversary/bg.png",
+      "bundleName": "loginbonus/event/4-5th_pre_anniversary",
+      "sha256": "686aa654095e469ff949fc0855579627aeeee913087dbd02ef08977a647cd292",
+      "size": 3705245,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/4-5th_pre_anniversary/bg-2.png",
+      "bundleName": "loginbonus/event/4-5th_pre_anniversary",
+      "sha256": "686aa654095e469ff949fc0855579627aeeee913087dbd02ef08977a647cd292",
+      "size": 3705245,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/4th_anniversary/bg.png",
+      "bundleName": "loginbonus/event/4th_anniversary",
+      "sha256": "d7dd0bd3f1afaa0689b82249da55b924c0423c25e5061a10ede4d4193279c946",
+      "size": 3807836,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/4th_anniversary/bg-2.png",
+      "bundleName": "loginbonus/event/4th_anniversary",
+      "sha256": "d7dd0bd3f1afaa0689b82249da55b924c0423c25e5061a10ede4d4193279c946",
+      "size": 3807836,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/4th_anniversary_countdown_01/bg.png",
+      "bundleName": "loginbonus/event/4th_anniversary_countdown_01",
+      "sha256": "c62fc9c4d8e059060ce4e4c79c66a448ef7b2f7393c2b13e12f00692ec0c77a3",
+      "size": 3348680,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/4th_anniversary_countdown_01/bg-2.png",
+      "bundleName": "loginbonus/event/4th_anniversary_countdown_01",
+      "sha256": "c62fc9c4d8e059060ce4e4c79c66a448ef7b2f7393c2b13e12f00692ec0c77a3",
+      "size": 3348680,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/4th_anniversary_countdown_02/bg.png",
+      "bundleName": "loginbonus/event/4th_anniversary_countdown_02",
+      "sha256": "5230706851636844740f155bee3540e09a402a9ca6a30b483a4ef4983ef19ad1",
+      "size": 3348251,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/4th_anniversary_countdown_02/bg-2.png",
+      "bundleName": "loginbonus/event/4th_anniversary_countdown_02",
+      "sha256": "5230706851636844740f155bee3540e09a402a9ca6a30b483a4ef4983ef19ad1",
+      "size": 3348251,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/4th_anniversary_countdown_03/bg.png",
+      "bundleName": "loginbonus/event/4th_anniversary_countdown_03",
+      "sha256": "c43ac2c3848114759d37a98778d19365a08daaa2e06b6232cf8bfbd287ad6f2d",
+      "size": 3352815,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/4th_anniversary_countdown_03/bg-2.png",
+      "bundleName": "loginbonus/event/4th_anniversary_countdown_03",
+      "sha256": "c43ac2c3848114759d37a98778d19365a08daaa2e06b6232cf8bfbd287ad6f2d",
+      "size": 3352815,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/4th_present4you_001/bg.png",
+      "bundleName": "loginbonus/event/4th_present4you_001",
+      "sha256": "7e3f26af61fddc4754b6977963c1528c82a793f25b87403fd38c04451a4a4ee6",
+      "size": 2885940,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/4th_present4you_001/bg-2.png",
+      "bundleName": "loginbonus/event/4th_present4you_001",
+      "sha256": "7e3f26af61fddc4754b6977963c1528c82a793f25b87403fd38c04451a4a4ee6",
+      "size": 2885940,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/4th_present4you_002/bg.png",
+      "bundleName": "loginbonus/event/4th_present4you_002",
+      "sha256": "cfff9319008d306f56e13e3290170a1f559db007776f9bb98e3501d3072a3b4b",
+      "size": 2818334,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/4th_present4you_002/bg-2.png",
+      "bundleName": "loginbonus/event/4th_present4you_002",
+      "sha256": "cfff9319008d306f56e13e3290170a1f559db007776f9bb98e3501d3072a3b4b",
+      "size": 2818334,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/4th_present4you_003/loginBonus_sample_003.png",
+      "bundleName": "loginbonus/event/4th_present4you_003",
+      "sha256": "785e35da500c8a4d647acaa6fb48dccf536318946c6eb22a59c87ace5c641eee",
+      "size": 2307814,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event/4th_present4you_003/loginBonus_sample_003-2.png",
+      "bundleName": "loginbonus/event/4th_present4you_003",
+      "sha256": "785e35da500c8a4d647acaa6fb48dccf536318946c6eb22a59c87ace5c641eee",
+      "size": 2307814,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event/4th_present4you_003/bg.png",
+      "bundleName": "loginbonus/event/4th_present4you_003",
+      "sha256": "4cae08a88b2853d009070327cb771fdc9ed6c28b05cd28ea95400f896df03f43",
+      "size": 2845900,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/4th_present4you_003/bg-2.png",
+      "bundleName": "loginbonus/event/4th_present4you_003",
+      "sha256": "4cae08a88b2853d009070327cb771fdc9ed6c28b05cd28ea95400f896df03f43",
+      "size": 2845900,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/4th_present4you_004/bg.png",
+      "bundleName": "loginbonus/event/4th_present4you_004",
+      "sha256": "a708f22b3907a11d6c8e8061eff3653374eb92562f2479c90c94b6b69001d608",
+      "size": 2811126,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/4th_present4you_004/bg-2.png",
+      "bundleName": "loginbonus/event/4th_present4you_004",
+      "sha256": "a708f22b3907a11d6c8e8061eff3653374eb92562f2479c90c94b6b69001d608",
+      "size": 2811126,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/4th_present4you_004/loginBonus_sample_004.png",
+      "bundleName": "loginbonus/event/4th_present4you_004",
+      "sha256": "129274084c781adcf43d2ac8e46f04fd87d4dafe16afc644e62ba25a13167337",
+      "size": 2326149,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event/4th_present4you_004/loginBonus_sample_004-2.png",
+      "bundleName": "loginbonus/event/4th_present4you_004",
+      "sha256": "129274084c781adcf43d2ac8e46f04fd87d4dafe16afc644e62ba25a13167337",
+      "size": 2326149,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event/4th_present4you_005/loginBonus_sample_005.png",
+      "bundleName": "loginbonus/event/4th_present4you_005",
+      "sha256": "8ddcd5adeffb26487fb478983f8a5bb80564c8a28468b1a6a61298fc4a878201",
+      "size": 2313077,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event/4th_present4you_005/loginBonus_sample_005-2.png",
+      "bundleName": "loginbonus/event/4th_present4you_005",
+      "sha256": "8ddcd5adeffb26487fb478983f8a5bb80564c8a28468b1a6a61298fc4a878201",
+      "size": 2313077,
+      "width": 2048,
+      "height": 1261
+    },
+    {
+      "path": "event/4th_present4you_005/bg.png",
+      "bundleName": "loginbonus/event/4th_present4you_005",
+      "sha256": "e902671cdc215176a02311d0c5b62b7bae5f128167261e34c99096315d9463da",
+      "size": 2810430,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/4th_present4you_005/bg-2.png",
+      "bundleName": "loginbonus/event/4th_present4you_005",
+      "sha256": "e902671cdc215176a02311d0c5b62b7bae5f128167261e34c99096315d9463da",
+      "size": 2810430,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5-5th_anniversary/bg.png",
+      "bundleName": "loginbonus/event/5-5th_anniversary",
+      "sha256": "0bb0aff46e5319c55aa57efb10ec2d23909c8631f652eb7629cafb647390cf65",
+      "size": 3889239,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5-5th_anniversary/bg-2.png",
+      "bundleName": "loginbonus/event/5-5th_anniversary",
+      "sha256": "0bb0aff46e5319c55aa57efb10ec2d23909c8631f652eb7629cafb647390cf65",
+      "size": 3889239,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5-5th_pre_anniversary/bg.png",
+      "bundleName": "loginbonus/event/5-5th_pre_anniversary",
+      "sha256": "e0113503683a9d98e82d8df124249e99caedb9c12eb1a2968d6eb42b3b1a00a5",
+      "size": 3630213,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5-5th_pre_anniversary/bg-2.png",
+      "bundleName": "loginbonus/event/5-5th_pre_anniversary",
+      "sha256": "e0113503683a9d98e82d8df124249e99caedb9c12eb1a2968d6eb42b3b1a00a5",
+      "size": 3630213,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_anniversary/bg.png",
+      "bundleName": "loginbonus/event/5th_anniversary",
+      "sha256": "fdb00dbf52849459e9dc18eeb3bf49a28ef6840125df6797d91bb45b708acadc",
+      "size": 4093924,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_anniversary/bg-2.png",
+      "bundleName": "loginbonus/event/5th_anniversary",
+      "sha256": "fdb00dbf52849459e9dc18eeb3bf49a28ef6840125df6797d91bb45b708acadc",
+      "size": 4093924,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_anniversary_countdown_01/bg.png",
+      "bundleName": "loginbonus/event/5th_anniversary_countdown_01",
+      "sha256": "22b73dec3209847d7288b4df1f0a4f5cf9e6fbe7e26c6d1fa0f1ecb04f15e87c",
+      "size": 2686002,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_anniversary_countdown_01/bg-2.png",
+      "bundleName": "loginbonus/event/5th_anniversary_countdown_01",
+      "sha256": "22b73dec3209847d7288b4df1f0a4f5cf9e6fbe7e26c6d1fa0f1ecb04f15e87c",
+      "size": 2686002,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_anniversary_countdown_02/bg.png",
+      "bundleName": "loginbonus/event/5th_anniversary_countdown_02",
+      "sha256": "2d42f36e33b7bcdb5b573f8c67cdd42d6f5cf27bdfc4f0b6a96b32276c93d4ef",
+      "size": 2685664,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_anniversary_countdown_02/bg-2.png",
+      "bundleName": "loginbonus/event/5th_anniversary_countdown_02",
+      "sha256": "2d42f36e33b7bcdb5b573f8c67cdd42d6f5cf27bdfc4f0b6a96b32276c93d4ef",
+      "size": 2685664,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_anniversary_countdown_03/bg.png",
+      "bundleName": "loginbonus/event/5th_anniversary_countdown_03",
+      "sha256": "d7cea67ab155f7ed744ec707f25242a018cd94f373fe355047fc2c789525fc58",
+      "size": 2684463,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_anniversary_countdown_03/bg-2.png",
+      "bundleName": "loginbonus/event/5th_anniversary_countdown_03",
+      "sha256": "d7cea67ab155f7ed744ec707f25242a018cd94f373fe355047fc2c789525fc58",
+      "size": 2684463,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_01_00/bg.png",
+      "bundleName": "loginbonus/event/5th_praise_login_01_00",
+      "sha256": "90a381ef8b0c29476e4dbe3e183d78892a70deae8e26667e8fa088d56f869e00",
+      "size": 3740826,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_01_00/bg-2.png",
+      "bundleName": "loginbonus/event/5th_praise_login_01_00",
+      "sha256": "90a381ef8b0c29476e4dbe3e183d78892a70deae8e26667e8fa088d56f869e00",
+      "size": 3740826,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_01_01/bg.png",
+      "bundleName": "loginbonus/event/5th_praise_login_01_01",
+      "sha256": "63fa5b87e6547c5be1c21f3ac4b3c4a1757e1161123cf4aca4683b6d2ca7327b",
+      "size": 3725409,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_01_01/bg-2.png",
+      "bundleName": "loginbonus/event/5th_praise_login_01_01",
+      "sha256": "63fa5b87e6547c5be1c21f3ac4b3c4a1757e1161123cf4aca4683b6d2ca7327b",
+      "size": 3725409,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_01_02/bg.png",
+      "bundleName": "loginbonus/event/5th_praise_login_01_02",
+      "sha256": "57d8a9672fa65ef37cd7c905ed842eafadd80826910782a58b66fe56e44e289d",
+      "size": 3735330,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_01_02/bg-2.png",
+      "bundleName": "loginbonus/event/5th_praise_login_01_02",
+      "sha256": "57d8a9672fa65ef37cd7c905ed842eafadd80826910782a58b66fe56e44e289d",
+      "size": 3735330,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_01_03/bg.png",
+      "bundleName": "loginbonus/event/5th_praise_login_01_03",
+      "sha256": "eae4865fb36bb94584bea3e710e4fefac09a8328aab2b72732e5f5a693a3cae0",
+      "size": 3730121,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_01_03/bg-2.png",
+      "bundleName": "loginbonus/event/5th_praise_login_01_03",
+      "sha256": "eae4865fb36bb94584bea3e710e4fefac09a8328aab2b72732e5f5a693a3cae0",
+      "size": 3730121,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_02_00/bg.png",
+      "bundleName": "loginbonus/event/5th_praise_login_02_00",
+      "sha256": "dced730a8894cb1d4ecb5c75602b2c2d3e738803088815bb64e3b28cf619e3f8",
+      "size": 3724750,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_02_00/bg-2.png",
+      "bundleName": "loginbonus/event/5th_praise_login_02_00",
+      "sha256": "dced730a8894cb1d4ecb5c75602b2c2d3e738803088815bb64e3b28cf619e3f8",
+      "size": 3724750,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_02_01/bg.png",
+      "bundleName": "loginbonus/event/5th_praise_login_02_01",
+      "sha256": "95f79efd3fce8baedae59773068f3b15050ac04a73057a7a927ef3bb4607d9a9",
+      "size": 3734151,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_02_01/bg-2.png",
+      "bundleName": "loginbonus/event/5th_praise_login_02_01",
+      "sha256": "95f79efd3fce8baedae59773068f3b15050ac04a73057a7a927ef3bb4607d9a9",
+      "size": 3734151,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_02_02/bg.png",
+      "bundleName": "loginbonus/event/5th_praise_login_02_02",
+      "sha256": "8384f4d6942ef577fc178ea2fd33612d696c71abe93b08a65d3f23dce5f38449",
+      "size": 3736143,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_02_02/bg-2.png",
+      "bundleName": "loginbonus/event/5th_praise_login_02_02",
+      "sha256": "8384f4d6942ef577fc178ea2fd33612d696c71abe93b08a65d3f23dce5f38449",
+      "size": 3736143,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_02_03/bg.png",
+      "bundleName": "loginbonus/event/5th_praise_login_02_03",
+      "sha256": "63fa5b87e6547c5be1c21f3ac4b3c4a1757e1161123cf4aca4683b6d2ca7327b",
+      "size": 3725409,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_02_03/bg-2.png",
+      "bundleName": "loginbonus/event/5th_praise_login_02_03",
+      "sha256": "63fa5b87e6547c5be1c21f3ac4b3c4a1757e1161123cf4aca4683b6d2ca7327b",
+      "size": 3725409,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_03_00/bg.png",
+      "bundleName": "loginbonus/event/5th_praise_login_03_00",
+      "sha256": "4a42dda8135f3913616554db329a98b256b09816dd7e61dc8c4b6ea5354a797d",
+      "size": 3745157,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_03_00/bg-2.png",
+      "bundleName": "loginbonus/event/5th_praise_login_03_00",
+      "sha256": "4a42dda8135f3913616554db329a98b256b09816dd7e61dc8c4b6ea5354a797d",
+      "size": 3745157,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_03_01/bg.png",
+      "bundleName": "loginbonus/event/5th_praise_login_03_01",
+      "sha256": "dced730a8894cb1d4ecb5c75602b2c2d3e738803088815bb64e3b28cf619e3f8",
+      "size": 3724750,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_03_01/bg-2.png",
+      "bundleName": "loginbonus/event/5th_praise_login_03_01",
+      "sha256": "dced730a8894cb1d4ecb5c75602b2c2d3e738803088815bb64e3b28cf619e3f8",
+      "size": 3724750,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_03_02/bg.png",
+      "bundleName": "loginbonus/event/5th_praise_login_03_02",
+      "sha256": "63fa5b87e6547c5be1c21f3ac4b3c4a1757e1161123cf4aca4683b6d2ca7327b",
+      "size": 3725409,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_03_02/bg-2.png",
+      "bundleName": "loginbonus/event/5th_praise_login_03_02",
+      "sha256": "63fa5b87e6547c5be1c21f3ac4b3c4a1757e1161123cf4aca4683b6d2ca7327b",
+      "size": 3725409,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_03_03/bg.png",
+      "bundleName": "loginbonus/event/5th_praise_login_03_03",
+      "sha256": "57d8a9672fa65ef37cd7c905ed842eafadd80826910782a58b66fe56e44e289d",
+      "size": 3735330,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_03_03/bg-2.png",
+      "bundleName": "loginbonus/event/5th_praise_login_03_03",
+      "sha256": "57d8a9672fa65ef37cd7c905ed842eafadd80826910782a58b66fe56e44e289d",
+      "size": 3735330,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_04_00/bg.png",
+      "bundleName": "loginbonus/event/5th_praise_login_04_00",
+      "sha256": "a1c219ed6edf4680b3733c4d8f08551608c3c9468806e3fd6d1b9fb6a4fc1e59",
+      "size": 3720425,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_04_00/bg-2.png",
+      "bundleName": "loginbonus/event/5th_praise_login_04_00",
+      "sha256": "a1c219ed6edf4680b3733c4d8f08551608c3c9468806e3fd6d1b9fb6a4fc1e59",
+      "size": 3720425,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_04_01/bg.png",
+      "bundleName": "loginbonus/event/5th_praise_login_04_01",
+      "sha256": "f9328ec896bfd5239713c28600e3b8c78c244dce8b261e40c2ae40b2b9fee9cf",
+      "size": 3726404,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_04_01/bg-2.png",
+      "bundleName": "loginbonus/event/5th_praise_login_04_01",
+      "sha256": "f9328ec896bfd5239713c28600e3b8c78c244dce8b261e40c2ae40b2b9fee9cf",
+      "size": 3726404,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_04_02/bg.png",
+      "bundleName": "loginbonus/event/5th_praise_login_04_02",
+      "sha256": "8384f4d6942ef577fc178ea2fd33612d696c71abe93b08a65d3f23dce5f38449",
+      "size": 3736143,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_04_02/bg-2.png",
+      "bundleName": "loginbonus/event/5th_praise_login_04_02",
+      "sha256": "8384f4d6942ef577fc178ea2fd33612d696c71abe93b08a65d3f23dce5f38449",
+      "size": 3736143,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_04_03/bg.png",
+      "bundleName": "loginbonus/event/5th_praise_login_04_03",
+      "sha256": "dced730a8894cb1d4ecb5c75602b2c2d3e738803088815bb64e3b28cf619e3f8",
+      "size": 3724750,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_04_03/bg-2.png",
+      "bundleName": "loginbonus/event/5th_praise_login_04_03",
+      "sha256": "dced730a8894cb1d4ecb5c75602b2c2d3e738803088815bb64e3b28cf619e3f8",
+      "size": 3724750,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_05_00/bg.png",
+      "bundleName": "loginbonus/event/5th_praise_login_05_00",
+      "sha256": "f9328ec896bfd5239713c28600e3b8c78c244dce8b261e40c2ae40b2b9fee9cf",
+      "size": 3726404,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_05_00/bg-2.png",
+      "bundleName": "loginbonus/event/5th_praise_login_05_00",
+      "sha256": "f9328ec896bfd5239713c28600e3b8c78c244dce8b261e40c2ae40b2b9fee9cf",
+      "size": 3726404,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_05_01/bg.png",
+      "bundleName": "loginbonus/event/5th_praise_login_05_01",
+      "sha256": "4a42dda8135f3913616554db329a98b256b09816dd7e61dc8c4b6ea5354a797d",
+      "size": 3745157,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_05_01/bg-2.png",
+      "bundleName": "loginbonus/event/5th_praise_login_05_01",
+      "sha256": "4a42dda8135f3913616554db329a98b256b09816dd7e61dc8c4b6ea5354a797d",
+      "size": 3745157,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_05_02/bg.png",
+      "bundleName": "loginbonus/event/5th_praise_login_05_02",
+      "sha256": "eae4865fb36bb94584bea3e710e4fefac09a8328aab2b72732e5f5a693a3cae0",
+      "size": 3730121,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_05_02/bg-2.png",
+      "bundleName": "loginbonus/event/5th_praise_login_05_02",
+      "sha256": "eae4865fb36bb94584bea3e710e4fefac09a8328aab2b72732e5f5a693a3cae0",
+      "size": 3730121,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_05_03/bg.png",
+      "bundleName": "loginbonus/event/5th_praise_login_05_03",
+      "sha256": "57d8a9672fa65ef37cd7c905ed842eafadd80826910782a58b66fe56e44e289d",
+      "size": 3735330,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_05_03/bg-2.png",
+      "bundleName": "loginbonus/event/5th_praise_login_05_03",
+      "sha256": "57d8a9672fa65ef37cd7c905ed842eafadd80826910782a58b66fe56e44e289d",
+      "size": 3735330,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_06_00/bg.png",
+      "bundleName": "loginbonus/event/5th_praise_login_06_00",
+      "sha256": "ca205309cd5b9daf073ea5df631b98b3604577951ad216522b510854d916223b",
+      "size": 3742815,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_06_00/bg-2.png",
+      "bundleName": "loginbonus/event/5th_praise_login_06_00",
+      "sha256": "ca205309cd5b9daf073ea5df631b98b3604577951ad216522b510854d916223b",
+      "size": 3742815,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_06_01/bg.png",
+      "bundleName": "loginbonus/event/5th_praise_login_06_01",
+      "sha256": "4a42dda8135f3913616554db329a98b256b09816dd7e61dc8c4b6ea5354a797d",
+      "size": 3745157,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_06_01/bg-2.png",
+      "bundleName": "loginbonus/event/5th_praise_login_06_01",
+      "sha256": "4a42dda8135f3913616554db329a98b256b09816dd7e61dc8c4b6ea5354a797d",
+      "size": 3745157,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_06_02/bg.png",
+      "bundleName": "loginbonus/event/5th_praise_login_06_02",
+      "sha256": "dced730a8894cb1d4ecb5c75602b2c2d3e738803088815bb64e3b28cf619e3f8",
+      "size": 3724750,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_06_02/bg-2.png",
+      "bundleName": "loginbonus/event/5th_praise_login_06_02",
+      "sha256": "dced730a8894cb1d4ecb5c75602b2c2d3e738803088815bb64e3b28cf619e3f8",
+      "size": 3724750,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_06_03/bg.png",
+      "bundleName": "loginbonus/event/5th_praise_login_06_03",
+      "sha256": "8384f4d6942ef577fc178ea2fd33612d696c71abe93b08a65d3f23dce5f38449",
+      "size": 3736143,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_06_03/bg-2.png",
+      "bundleName": "loginbonus/event/5th_praise_login_06_03",
+      "sha256": "8384f4d6942ef577fc178ea2fd33612d696c71abe93b08a65d3f23dce5f38449",
+      "size": 3736143,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_07_00/bg.png",
+      "bundleName": "loginbonus/event/5th_praise_login_07_00",
+      "sha256": "63fa5b87e6547c5be1c21f3ac4b3c4a1757e1161123cf4aca4683b6d2ca7327b",
+      "size": 3725409,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_07_00/bg-2.png",
+      "bundleName": "loginbonus/event/5th_praise_login_07_00",
+      "sha256": "63fa5b87e6547c5be1c21f3ac4b3c4a1757e1161123cf4aca4683b6d2ca7327b",
+      "size": 3725409,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_07_01/bg.png",
+      "bundleName": "loginbonus/event/5th_praise_login_07_01",
+      "sha256": "eae4865fb36bb94584bea3e710e4fefac09a8328aab2b72732e5f5a693a3cae0",
+      "size": 3730121,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_07_01/bg-2.png",
+      "bundleName": "loginbonus/event/5th_praise_login_07_01",
+      "sha256": "eae4865fb36bb94584bea3e710e4fefac09a8328aab2b72732e5f5a693a3cae0",
+      "size": 3730121,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_07_02/bg.png",
+      "bundleName": "loginbonus/event/5th_praise_login_07_02",
+      "sha256": "dced730a8894cb1d4ecb5c75602b2c2d3e738803088815bb64e3b28cf619e3f8",
+      "size": 3724750,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_07_02/bg-2.png",
+      "bundleName": "loginbonus/event/5th_praise_login_07_02",
+      "sha256": "dced730a8894cb1d4ecb5c75602b2c2d3e738803088815bb64e3b28cf619e3f8",
+      "size": 3724750,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_07_03/bg.png",
+      "bundleName": "loginbonus/event/5th_praise_login_07_03",
+      "sha256": "95f79efd3fce8baedae59773068f3b15050ac04a73057a7a927ef3bb4607d9a9",
+      "size": 3734151,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/5th_praise_login_07_03/bg-2.png",
+      "bundleName": "loginbonus/event/5th_praise_login_07_03",
+      "sha256": "95f79efd3fce8baedae59773068f3b15050ac04a73057a7a927ef3bb4607d9a9",
+      "size": 3734151,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/6th_anniversary/bg.png",
+      "bundleName": "loginbonus/event/6th_anniversary",
+      "sha256": "302c239eac5b3bb0f4b08ab57e6acff7053a2820ceb0d1f3bdf2ad13a4a381db",
+      "size": 3914659,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/6th_anniversary/bg-2.png",
+      "bundleName": "loginbonus/event/6th_anniversary",
+      "sha256": "302c239eac5b3bb0f4b08ab57e6acff7053a2820ceb0d1f3bdf2ad13a4a381db",
+      "size": 3914659,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/6th_anniversary_countdown_01/bg.png",
+      "bundleName": "loginbonus/event/6th_anniversary_countdown_01",
+      "sha256": "51e91be0d0a613ab4da166ffe1eddf58288bcfd4cb118285f656fdd2dd56f84f",
+      "size": 2551125,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/6th_anniversary_countdown_01/bg-2.png",
+      "bundleName": "loginbonus/event/6th_anniversary_countdown_01",
+      "sha256": "51e91be0d0a613ab4da166ffe1eddf58288bcfd4cb118285f656fdd2dd56f84f",
+      "size": 2551125,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/6th_anniversary_countdown_02/bg.png",
+      "bundleName": "loginbonus/event/6th_anniversary_countdown_02",
+      "sha256": "8bc54c4c6b5d14b163493df160ece23c470a861d70939437b4458a6754b41a0a",
+      "size": 2550730,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/6th_anniversary_countdown_02/bg-2.png",
+      "bundleName": "loginbonus/event/6th_anniversary_countdown_02",
+      "sha256": "8bc54c4c6b5d14b163493df160ece23c470a861d70939437b4458a6754b41a0a",
+      "size": 2550730,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/6th_anniversary_countdown_03/bg.png",
+      "bundleName": "loginbonus/event/6th_anniversary_countdown_03",
+      "sha256": "0b481d18e5d93a9336f35a2526ae1d6e22d44ba12fb19d7b4915d2e3f5f9be2d",
+      "size": 2549572,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/6th_anniversary_countdown_03/bg-2.png",
+      "bundleName": "loginbonus/event/6th_anniversary_countdown_03",
+      "sha256": "0b481d18e5d93a9336f35a2526ae1d6e22d44ba12fb19d7b4915d2e3f5f9be2d",
+      "size": 2549572,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/akuno_collab_revival_2025/bg.png",
+      "bundleName": "loginbonus/event/akuno_collab_revival_2025",
+      "sha256": "b43e73614e0ff1929484f3fcbfa57363cce9132b2f2e9ebc38e76212907d7d9b",
+      "size": 4772163,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/akuno_collab_revival_2025/bg-2.png",
+      "bundleName": "loginbonus/event/akuno_collab_revival_2025",
+      "sha256": "b43e73614e0ff1929484f3fcbfa57363cce9132b2f2e9ebc38e76212907d7d9b",
+      "size": 4772163,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/championship_2025/bg.png",
+      "bundleName": "loginbonus/event/championship_2025",
+      "sha256": "e3af4393f79bac4f5e926e3c703471363ec9d411a5d1b111bd692e8e06f54d67",
+      "size": 3054080,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/championship_2025/bg-2.png",
+      "bundleName": "loginbonus/event/championship_2025",
+      "sha256": "e3af4393f79bac4f5e926e3c703471363ec9d411a5d1b111bd692e8e06f54d67",
+      "size": 3054080,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/championship_2026/bg.png",
+      "bundleName": "loginbonus/event/championship_2026",
+      "sha256": "65e1e726920b09144422e50db20f9b9c5e459cdc4e20d94e891090efee499039",
+      "size": 1921449,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/championship_2026/bg-2.png",
+      "bundleName": "loginbonus/event/championship_2026",
+      "sha256": "65e1e726920b09144422e50db20f9b9c5e459cdc4e20d94e891090efee499039",
+      "size": 1921449,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/christmas_2023/bg.png",
+      "bundleName": "loginbonus/event/christmas_2023",
+      "sha256": "c1ad547ff352f45625da44f96ab373dcee6e8d81d3331fe14f47e29a353ca06f",
+      "size": 3279705,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/christmas_2023/bg-2.png",
+      "bundleName": "loginbonus/event/christmas_2023",
+      "sha256": "c1ad547ff352f45625da44f96ab373dcee6e8d81d3331fe14f47e29a353ca06f",
+      "size": 3279705,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/christmas_2024/bg.png",
+      "bundleName": "loginbonus/event/christmas_2024",
+      "sha256": "a39638854085b908df1b12fb84ee607fd9376c048d6fe51fe6f4362cf1f512aa",
+      "size": 3887664,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/christmas_2024/bg-2.png",
+      "bundleName": "loginbonus/event/christmas_2024",
+      "sha256": "a39638854085b908df1b12fb84ee607fd9376c048d6fe51fe6f4362cf1f512aa",
+      "size": 3887664,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/christmas_2025/bg.png",
+      "bundleName": "loginbonus/event/christmas_2025",
+      "sha256": "447f1f4ae2be4312416c8b65085a7ed9d87e29bb369b8cf596eb8962fdc0b786",
+      "size": 3005087,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/christmas_2025/bg-2.png",
+      "bundleName": "loginbonus/event/christmas_2025",
+      "sha256": "447f1f4ae2be4312416c8b65085a7ed9d87e29bb369b8cf596eb8962fdc0b786",
+      "size": 3005087,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/cinema_logincp_2025/bg.png",
+      "bundleName": "loginbonus/event/cinema_logincp_2025",
+      "sha256": "6524657ccc53f4b2d9ff22364d9570010c6dc3a2fc9a92a842605f7934711c35",
+      "size": 3243565,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/cinema_logincp_2025/bg-2.png",
+      "bundleName": "loginbonus/event/cinema_logincp_2025",
+      "sha256": "6524657ccc53f4b2d9ff22364d9570010c6dc3a2fc9a92a842605f7934711c35",
+      "size": 3243565,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/compass_collabo_2026/bg.png",
+      "bundleName": "loginbonus/event/compass_collabo_2026",
+      "sha256": "fb2e76d002af657e2ea74573375cf67fe639d7f061fcf4e17da14831cd2f2e07",
+      "size": 956823,
+      "width": 2520,
+      "height": 1440
+    },
+    {
+      "path": "event/compass_collabo_2026/bg-2.png",
+      "bundleName": "loginbonus/event/compass_collabo_2026",
+      "sha256": "fb2e76d002af657e2ea74573375cf67fe639d7f061fcf4e17da14831cd2f2e07",
+      "size": 956823,
+      "width": 2520,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_2023/bg.png",
+      "bundleName": "loginbonus/event/countdown_2023",
+      "sha256": "3d59b9611d41d8514cb82e40558e9d1c50430e70aa864714bd0fbe8ec6ac5661",
+      "size": 4138989,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_2023/bg-2.png",
+      "bundleName": "loginbonus/event/countdown_2023",
+      "sha256": "3d59b9611d41d8514cb82e40558e9d1c50430e70aa864714bd0fbe8ec6ac5661",
+      "size": 4138989,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_2025/bg.png",
+      "bundleName": "loginbonus/event/countdown_2025",
+      "sha256": "332fd1e5d8dad309f48ce879e8e924020c1b25478b63fc71482f59ef75d0c099",
+      "size": 2632264,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_2025/bg-2.png",
+      "bundleName": "loginbonus/event/countdown_2025",
+      "sha256": "332fd1e5d8dad309f48ce879e8e924020c1b25478b63fc71482f59ef75d0c099",
+      "size": 2632264,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_2026/bg.png",
+      "bundleName": "loginbonus/event/countdown_2026",
+      "sha256": "d4c94aeb9cc265afae29ef1c6db9e5bb91bd1e71f3de1c69ec5dd91ec23e71de",
+      "size": 2740231,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_2026/bg-2.png",
+      "bundleName": "loginbonus/event/countdown_2026",
+      "sha256": "d4c94aeb9cc265afae29ef1c6db9e5bb91bd1e71f3de1c69ec5dd91ec23e71de",
+      "size": 2740231,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_000_joint_lon_vbs_01/bg.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_000_joint_lon_vbs_01",
+      "sha256": "54cca2ff8732329a85c78759f27df02bd8a5d3c4451235d99e2be77e20621a20",
+      "size": 3593725,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_000_joint_lon_vbs_01/bg-2.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_000_joint_lon_vbs_01",
+      "sha256": "18a12e97a0a71b52131cf117270389b03c9505bf5f04f362128d4277a8e2054a",
+      "size": 3593738,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_000_joint_lon_vbs_02/bg.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_000_joint_lon_vbs_02",
+      "sha256": "757ae4a7ca72a81b46a3240d3d127baae7afda44750f12390db78defdf67fcae",
+      "size": 3592742,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_000_joint_lon_vbs_02/bg-2.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_000_joint_lon_vbs_02",
+      "sha256": "7dcc6d16667b205698b0b6a791e919123e64981a80ed16e301406e1aca8a8944",
+      "size": 3592754,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_000_joint_lon_vbs_03/bg.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_000_joint_lon_vbs_03",
+      "sha256": "3d285c16375ffa969082d6126928c4f31563dd6cc6b4be440d97ff8cef223909",
+      "size": 3596735,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_000_joint_lon_vbs_03/bg-2.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_000_joint_lon_vbs_03",
+      "sha256": "a8f0a75c586a606f77c685ec645af459cb24542a00abd7d433b49df57a8b9301",
+      "size": 3596747,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_000_joint_mm_wd_01/bg.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_000_joint_mm_wd_01",
+      "sha256": "4b19a7d5f14c4ded2a83ed80e937c2219b4288d6615a1a1a6bf1bed0c93b7aa3",
+      "size": 3307249,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_000_joint_mm_wd_01/bg-2.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_000_joint_mm_wd_01",
+      "sha256": "4b19a7d5f14c4ded2a83ed80e937c2219b4288d6615a1a1a6bf1bed0c93b7aa3",
+      "size": 3307249,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_000_joint_mm_wd_02/bg.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_000_joint_mm_wd_02",
+      "sha256": "02c3420414155464301ed18ea7d350a3f8bc02811291c911b1a9d8d32af9cee3",
+      "size": 3306360,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_000_joint_mm_wd_02/bg-2.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_000_joint_mm_wd_02",
+      "sha256": "02c3420414155464301ed18ea7d350a3f8bc02811291c911b1a9d8d32af9cee3",
+      "size": 3306360,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_000_joint_mm_wd_03/bg.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_000_joint_mm_wd_03",
+      "sha256": "ba4c1c7ac12f2e7562baf60e69746a42706e9f400db6968c169376ff67c464a9",
+      "size": 3310292,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_000_joint_mm_wd_03/bg-2.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_000_joint_mm_wd_03",
+      "sha256": "ba4c1c7ac12f2e7562baf60e69746a42706e9f400db6968c169376ff67c464a9",
+      "size": 3310292,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_000_joint_nc_vs_01/bg.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_000_joint_nc_vs_01",
+      "sha256": "99fc9e613bffca5afd61c44b5710cb1cb9543edc640ff4701daf94e4f6e02631",
+      "size": 3007127,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_000_joint_nc_vs_01/bg-2.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_000_joint_nc_vs_01",
+      "sha256": "99fc9e613bffca5afd61c44b5710cb1cb9543edc640ff4701daf94e4f6e02631",
+      "size": 3007127,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_000_joint_nc_vs_02/bg.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_000_joint_nc_vs_02",
+      "sha256": "c7bac8c70f261812bc22c8107696324de00f001fed28290e9499b0871ca2fe97",
+      "size": 3006607,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_000_joint_nc_vs_02/bg-2.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_000_joint_nc_vs_02",
+      "sha256": "c7bac8c70f261812bc22c8107696324de00f001fed28290e9499b0871ca2fe97",
+      "size": 3006607,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_000_joint_nc_vs_03/bg.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_000_joint_nc_vs_03",
+      "sha256": "7e90e65aae648f0da829460f4a8e0bfc383531e6bcecd13c01ae94560775dd94",
+      "size": 3009879,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_000_joint_nc_vs_03/bg-2.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_000_joint_nc_vs_03",
+      "sha256": "7e90e65aae648f0da829460f4a8e0bfc383531e6bcecd13c01ae94560775dd94",
+      "size": 3009879,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_007_joint_sp_01/bg.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_007_joint_sp_01",
+      "sha256": "c3d965e6721cfcbc1afd98418c4032324579a5770377d85ff269888420c2b90d",
+      "size": 2643720,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_007_joint_sp_01/bg-2.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_007_joint_sp_01",
+      "sha256": "c3d965e6721cfcbc1afd98418c4032324579a5770377d85ff269888420c2b90d",
+      "size": 2643720,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_007_joint_sp_02/bg.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_007_joint_sp_02",
+      "sha256": "3ad6efcaa49ec98cbca6802b4b7b90272714c211e4a0a8286aa688b1abba5f15",
+      "size": 2642762,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_007_joint_sp_02/bg-2.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_007_joint_sp_02",
+      "sha256": "3ad6efcaa49ec98cbca6802b4b7b90272714c211e4a0a8286aa688b1abba5f15",
+      "size": 2642762,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_007_joint_sp_03/bg.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_007_joint_sp_03",
+      "sha256": "08d183e8d4854b7707007c4d36de4b08f517833f4fd3f180671efcabe522adb2",
+      "size": 2646632,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_007_joint_sp_03/bg-2.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_007_joint_sp_03",
+      "sha256": "08d183e8d4854b7707007c4d36de4b08f517833f4fd3f180671efcabe522adb2",
+      "size": 2646632,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_008_joint_sp_01/bg.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_008_joint_sp_01",
+      "sha256": "860fa832ba28c31d838eb19d972bcbb65f5049ebb4d8714cb33c43f22686155c",
+      "size": 4282943,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_008_joint_sp_01/bg-2.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_008_joint_sp_01",
+      "sha256": "860fa832ba28c31d838eb19d972bcbb65f5049ebb4d8714cb33c43f22686155c",
+      "size": 4282943,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_008_joint_sp_02/bg.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_008_joint_sp_02",
+      "sha256": "d2da959f3b76ee5be050ce3dc82f3f428f3174b089fcab76f68043c32495766b",
+      "size": 4281977,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_008_joint_sp_02/bg-2.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_008_joint_sp_02",
+      "sha256": "d2da959f3b76ee5be050ce3dc82f3f428f3174b089fcab76f68043c32495766b",
+      "size": 4281977,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_008_joint_sp_03/bg.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_008_joint_sp_03",
+      "sha256": "35d496cb507e9839d1b55cae5f0a6e3f206c8be2cafbc77ff654192ed1f6ee57",
+      "size": 4280784,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_008_joint_sp_03/bg-2.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_008_joint_sp_03",
+      "sha256": "35d496cb507e9839d1b55cae5f0a6e3f206c8be2cafbc77ff654192ed1f6ee57",
+      "size": 4280784,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_008_joint_sp_04/bg.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_008_joint_sp_04",
+      "sha256": "887306adb1078b3c2e02df92fb98fbde2358bc50dc9d4209b321b8a07a239330",
+      "size": 4281102,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_008_joint_sp_04/bg-2.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_008_joint_sp_04",
+      "sha256": "887306adb1078b3c2e02df92fb98fbde2358bc50dc9d4209b321b8a07a239330",
+      "size": 4281102,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_010_joint_sp_01/bg.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_010_joint_sp_01",
+      "sha256": "eaf5f18eeb265ee0bb1ce4ecb782afd047b1acbe39863e54f6fc44b7747bcb14",
+      "size": 4860786,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_010_joint_sp_01/bg-2.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_010_joint_sp_01",
+      "sha256": "eaf5f18eeb265ee0bb1ce4ecb782afd047b1acbe39863e54f6fc44b7747bcb14",
+      "size": 4860786,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_010_joint_sp_02/bg.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_010_joint_sp_02",
+      "sha256": "f200e9e6764e6e877d968a45e2df4bbfc1f5989925492253c0860e84d3b51789",
+      "size": 4859654,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_010_joint_sp_02/bg-2.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_010_joint_sp_02",
+      "sha256": "f200e9e6764e6e877d968a45e2df4bbfc1f5989925492253c0860e84d3b51789",
+      "size": 4859654,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_010_joint_sp_03/bg.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_010_joint_sp_03",
+      "sha256": "79a09ecb84793c8861a200f01e7c7efa8d09ca19202b2fb296cb81712d1d5666",
+      "size": 4858310,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_010_joint_sp_03/bg-2.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_010_joint_sp_03",
+      "sha256": "79a09ecb84793c8861a200f01e7c7efa8d09ca19202b2fb296cb81712d1d5666",
+      "size": 4858310,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_010_joint_sp_04/bg.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_010_joint_sp_04",
+      "sha256": "c11090ca1e4f13ec6bb8a9a68ea4fcc32fb2e8641fe0e0e3c47b489fb51f80e6",
+      "size": 4858853,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/countdown_connectlive_010_joint_sp_04/bg-2.png",
+      "bundleName": "loginbonus/event/countdown_connectlive_010_joint_sp_04",
+      "sha256": "c11090ca1e4f13ec6bb8a9a68ea4fcc32fb2e8641fe0e0e3c47b489fb51f80e6",
+      "size": 4858853,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/dc_tieup_2026/bg.png",
+      "bundleName": "loginbonus/event/dc_tieup_2026",
+      "sha256": "54f96298744e4e04ff54d75f8984113bc091cff01d364ac89062fe053888b5b8",
+      "size": 2672455,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/dc_tieup_2026/bg-2.png",
+      "bundleName": "loginbonus/event/dc_tieup_2026",
+      "sha256": "54f96298744e4e04ff54d75f8984113bc091cff01d364ac89062fe053888b5b8",
+      "size": 2672455,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/egg_collab_2025/bg.png",
+      "bundleName": "loginbonus/event/egg_collab_2025",
+      "sha256": "0375b48d28f2fbc7a61c92627453e4a1e37ef3b2dbe07c1d08629463dfad37d3",
+      "size": 3203012,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/egg_collab_2025/bg-2.png",
+      "bundleName": "loginbonus/event/egg_collab_2025",
+      "sha256": "0375b48d28f2fbc7a61c92627453e4a1e37ef3b2dbe07c1d08629463dfad37d3",
+      "size": 3203012,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/ensemble_collab_2025/bg.png",
+      "bundleName": "loginbonus/event/ensemble_collab_2025",
+      "sha256": "d53e794cb80f616df73d9d5b05dc95cea4440023b43ded5003a2512b843fd5f4",
+      "size": 2691758,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/ensemble_collab_2025/bg-2.png",
+      "bundleName": "loginbonus/event/ensemble_collab_2025",
+      "sha256": "d53e794cb80f616df73d9d5b05dc95cea4440023b43ded5003a2512b843fd5f4",
+      "size": 2691758,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/ensemble_collab_2026/bg.png",
+      "bundleName": "loginbonus/event/ensemble_collab_2026",
+      "sha256": "61f6fc525d6cc170595e34b1acab9ea703645eebe5ed009c8b9ac749d8cb5985",
+      "size": 2698602,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/ensemble_collab_2026/bg-2.png",
+      "bundleName": "loginbonus/event/ensemble_collab_2026",
+      "sha256": "61f6fc525d6cc170595e34b1acab9ea703645eebe5ed009c8b9ac749d8cb5985",
+      "size": 2698602,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/event/bg.png",
+      "bundleName": "loginbonus/event/event",
+      "sha256": "ca2bba6644e523efd69279a82a9ab5ddc0ef4c8aee6c2e7638d4e3f53d9f0016",
+      "size": 4227383,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/event/bg-2.png",
+      "bundleName": "loginbonus/event/event",
+      "sha256": "ca2bba6644e523efd69279a82a9ab5ddc0ef4c8aee6c2e7638d4e3f53d9f0016",
+      "size": 4227383,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/gw_2024/bg.png",
+      "bundleName": "loginbonus/event/gw_2024",
+      "sha256": "88ab2924a31d22be7c0f373f32cb7cf518a44b314e4843378f6ec4d4b6bab266",
+      "size": 4396396,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/gw_2024/bg-2.png",
+      "bundleName": "loginbonus/event/gw_2024",
+      "sha256": "88ab2924a31d22be7c0f373f32cb7cf518a44b314e4843378f6ec4d4b6bab266",
+      "size": 4396396,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/gw_2025/bg.png",
+      "bundleName": "loginbonus/event/gw_2025",
+      "sha256": "39d6502733630b61c02a048eb65aef7d56233ba0f6d4b4ca064ceb402a765596",
+      "size": 1789213,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/gw_2025/bg-2.png",
+      "bundleName": "loginbonus/event/gw_2025",
+      "sha256": "39d6502733630b61c02a048eb65aef7d56233ba0f6d4b4ca064ceb402a765596",
+      "size": 1789213,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/gw_2026/bg.png",
+      "bundleName": "loginbonus/event/gw_2026",
+      "sha256": "31d2fa1b0c93d6901d5ae4be893e75fba2f46d5dbb5096ca71bafbfc421c503f",
+      "size": 3162634,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/gw_2026/bg-2.png",
+      "bundleName": "loginbonus/event/gw_2026",
+      "sha256": "31d2fa1b0c93d6901d5ae4be893e75fba2f46d5dbb5096ca71bafbfc421c503f",
+      "size": 3162634,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/halloween_2023/bg.png",
+      "bundleName": "loginbonus/event/halloween_2023",
+      "sha256": "81bc90c71c05098645a787338a1f643d3391946f39801e6a18f28feb3d7cb2c0",
+      "size": 3078386,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/halloween_2023/bg-2.png",
+      "bundleName": "loginbonus/event/halloween_2023",
+      "sha256": "81bc90c71c05098645a787338a1f643d3391946f39801e6a18f28feb3d7cb2c0",
+      "size": 3078386,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/halloween_2024/bg.png",
+      "bundleName": "loginbonus/event/halloween_2024",
+      "sha256": "cec916ad45a64722e6da1ae861d81b4140ccbd818a51955b1302c2c870003d4b",
+      "size": 4365800,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/halloween_2024/bg-2.png",
+      "bundleName": "loginbonus/event/halloween_2024",
+      "sha256": "cec916ad45a64722e6da1ae861d81b4140ccbd818a51955b1302c2c870003d4b",
+      "size": 4365800,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/halloween_2025/bg.png",
+      "bundleName": "loginbonus/event/halloween_2025",
+      "sha256": "9affdc0bedeadc625da7c7a6c0c988e75223a16d36e045d7234c94774d2b0f44",
+      "size": 3980740,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/halloween_2025/bg-2.png",
+      "bundleName": "loginbonus/event/halloween_2025",
+      "sha256": "9affdc0bedeadc625da7c7a6c0c988e75223a16d36e045d7234c94774d2b0f44",
+      "size": 3980740,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/halloween_2026/bg.png",
+      "bundleName": "loginbonus/event/halloween_2026",
+      "sha256": "fda684de9e5b2584f19f573eac5db89724cd86dfba85af0511a78a245d72a58c",
+      "size": 3827673,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/halloween_2026/bg-2.png",
+      "bundleName": "loginbonus/event/halloween_2026",
+      "sha256": "fda684de9e5b2584f19f573eac5db89724cd86dfba85af0511a78a245d72a58c",
+      "size": 3827673,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/magicalmirai_2024/bg.png",
+      "bundleName": "loginbonus/event/magicalmirai_2024",
+      "sha256": "1ff4d78b6813364735d1d67b69f0ddd422d0ef6f5b1563282448a3ad888efa32",
+      "size": 3632919,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/magicalmirai_2024/bg-2.png",
+      "bundleName": "loginbonus/event/magicalmirai_2024",
+      "sha256": "1ff4d78b6813364735d1d67b69f0ddd422d0ef6f5b1563282448a3ad888efa32",
+      "size": 3632919,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/magicalmirai_2025/bg.png",
+      "bundleName": "loginbonus/event/magicalmirai_2025",
+      "sha256": "1abd74a69acdb46c5824ead11fc697261b3a5e0608e771e41f779b4967aca931",
+      "size": 4346833,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/magicalmirai_2025/bg-2.png",
+      "bundleName": "loginbonus/event/magicalmirai_2025",
+      "sha256": "1abd74a69acdb46c5824ead11fc697261b3a5e0608e771e41f779b4967aca931",
+      "size": 4346833,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/magicalmirai_2026/bg.png",
+      "bundleName": "loginbonus/event/magicalmirai_2026",
+      "sha256": "76ccf9d10d6349c7aadf1da358638f6d37e344040d31ae8e85485f74b4252356",
+      "size": 3511792,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/magicalmirai_2026/bg-2.png",
+      "bundleName": "loginbonus/event/magicalmirai_2026",
+      "sha256": "76ccf9d10d6349c7aadf1da358638f6d37e344040d31ae8e85485f74b4252356",
+      "size": 3511792,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/memorieseevent_1_2026/bg.png",
+      "bundleName": "loginbonus/event/memorieseevent_1_2026",
+      "sha256": "8d9bfa2d4c303f1a6cb99ccb80406fa83218cf1b863e4f72bdd986dc8b70b3c4",
+      "size": 3702125,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/memorieseevent_1_2026/bg-2.png",
+      "bundleName": "loginbonus/event/memorieseevent_1_2026",
+      "sha256": "8d9bfa2d4c303f1a6cb99ccb80406fa83218cf1b863e4f72bdd986dc8b70b3c4",
+      "size": 3702125,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/memorieseevent_2_2026/bg.png",
+      "bundleName": "loginbonus/event/memorieseevent_2_2026",
+      "sha256": "24f80e8cc4cd3936a5b8da837975c2726f2a3e72aa1a0fe2fbd2c85eca5875be",
+      "size": 4704198,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/memorieseevent_2_2026/bg-2.png",
+      "bundleName": "loginbonus/event/memorieseevent_2_2026",
+      "sha256": "24f80e8cc4cd3936a5b8da837975c2726f2a3e72aa1a0fe2fbd2c85eca5875be",
+      "size": 4704198,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/memorieseevent_3_2026/bg.png",
+      "bundleName": "loginbonus/event/memorieseevent_3_2026",
+      "sha256": "f688eebb9e0f55da43527578d8b01c3f936bbf50e9f12d3fcc6f32e49e5d80c2",
+      "size": 4372851,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/memorieseevent_3_2026/bg-2.png",
+      "bundleName": "loginbonus/event/memorieseevent_3_2026",
+      "sha256": "f688eebb9e0f55da43527578d8b01c3f936bbf50e9f12d3fcc6f32e49e5d80c2",
+      "size": 4372851,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/memorieseevent_4_2026/bg.png",
+      "bundleName": "loginbonus/event/memorieseevent_4_2026",
+      "sha256": "ee2eeb43abd0357e9349d2111f1e9563ad52c8e75463a07bcd5ca44fd3ecc971",
+      "size": 4231327,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/memorieseevent_4_2026/bg-2.png",
+      "bundleName": "loginbonus/event/memorieseevent_4_2026",
+      "sha256": "ee2eeb43abd0357e9349d2111f1e9563ad52c8e75463a07bcd5ca44fd3ecc971",
+      "size": 4231327,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/mikusday_2024/bg.png",
+      "bundleName": "loginbonus/event/mikusday_2024",
+      "sha256": "bc6aff4755cfb33a97b40b5bf2492ee97c1cc7cef0f72f5c38b86c6d2ac02b95",
+      "size": 4034221,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/mikusday_2024/bg-2.png",
+      "bundleName": "loginbonus/event/mikusday_2024",
+      "sha256": "bc6aff4755cfb33a97b40b5bf2492ee97c1cc7cef0f72f5c38b86c6d2ac02b95",
+      "size": 4034221,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/mikusday_2025/bg.png",
+      "bundleName": "loginbonus/event/mikusday_2025",
+      "sha256": "0a67414ffa0577635d608a98bf37a3b7607330469da295f04d87bbdfb1331e4c",
+      "size": 4221396,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/mikusday_2025/bg-2.png",
+      "bundleName": "loginbonus/event/mikusday_2025",
+      "sha256": "0a67414ffa0577635d608a98bf37a3b7607330469da295f04d87bbdfb1331e4c",
+      "size": 4221396,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/mikusday_2026/bg.png",
+      "bundleName": "loginbonus/event/mikusday_2026",
+      "sha256": "3c5b6eb66f50096053fdf30f24a95ef477dd4b604c261db798da65ec97fef1e6",
+      "size": 2883626,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/mikusday_2026/bg-2.png",
+      "bundleName": "loginbonus/event/mikusday_2026",
+      "sha256": "3c5b6eb66f50096053fdf30f24a95ef477dd4b604c261db798da65ec97fef1e6",
+      "size": 2883626,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/movie_countdown_01/bg.png",
+      "bundleName": "loginbonus/event/movie_countdown_01",
+      "sha256": "4bcf1aae04b65b7ec5115e7e9f850678253e1155bf6b3697d120ef51f3db6a90",
+      "size": 2683520,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/movie_countdown_01/bg-2.png",
+      "bundleName": "loginbonus/event/movie_countdown_01",
+      "sha256": "4bcf1aae04b65b7ec5115e7e9f850678253e1155bf6b3697d120ef51f3db6a90",
+      "size": 2683520,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/movie_countdown_02/bg.png",
+      "bundleName": "loginbonus/event/movie_countdown_02",
+      "sha256": "d019cefe52b71fac8bb603854e80720390aa5ad53c6c89de2af164c0eaa53e15",
+      "size": 2917214,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/movie_countdown_02/bg-2.png",
+      "bundleName": "loginbonus/event/movie_countdown_02",
+      "sha256": "d019cefe52b71fac8bb603854e80720390aa5ad53c6c89de2af164c0eaa53e15",
+      "size": 2917214,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/movie_countdown_03/bg.png",
+      "bundleName": "loginbonus/event/movie_countdown_03",
+      "sha256": "d0e43938414fd01569cae20e940956e662f46507338aa5a193a9c3b0019c0e7f",
+      "size": 2775506,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/movie_countdown_03/bg-2.png",
+      "bundleName": "loginbonus/event/movie_countdown_03",
+      "sha256": "d0e43938414fd01569cae20e940956e662f46507338aa5a193a9c3b0019c0e7f",
+      "size": 2775506,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/movie_countdown_04/bg.png",
+      "bundleName": "loginbonus/event/movie_countdown_04",
+      "sha256": "014dd75038fe4eb80f4abeeaf7538a69479b7ed5da64e7acfa31701265d4c74c",
+      "size": 2820560,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/movie_countdown_04/bg-2.png",
+      "bundleName": "loginbonus/event/movie_countdown_04",
+      "sha256": "014dd75038fe4eb80f4abeeaf7538a69479b7ed5da64e7acfa31701265d4c74c",
+      "size": 2820560,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/movie_countdown_05/bg.png",
+      "bundleName": "loginbonus/event/movie_countdown_05",
+      "sha256": "3db07099a20927f27169bc72bbc5b79f298013fcf28d1b009036b0a100f859dc",
+      "size": 2820734,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/movie_countdown_05/bg-2.png",
+      "bundleName": "loginbonus/event/movie_countdown_05",
+      "sha256": "3db07099a20927f27169bc72bbc5b79f298013fcf28d1b009036b0a100f859dc",
+      "size": 2820734,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/movie_countdown_06/bg.png",
+      "bundleName": "loginbonus/event/movie_countdown_06",
+      "sha256": "a447e990a5a95f3029c70eb757f92c06604cbe8114bee58ea29cef2caa15ed90",
+      "size": 3172975,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/movie_countdown_06/bg-2.png",
+      "bundleName": "loginbonus/event/movie_countdown_06",
+      "sha256": "a447e990a5a95f3029c70eb757f92c06604cbe8114bee58ea29cef2caa15ed90",
+      "size": 3172975,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/newyear_2024/bg.png",
+      "bundleName": "loginbonus/event/newyear_2024",
+      "sha256": "4eaafd576af7d82d3853055b0df3d114847f149892623a788a4e61f10826e4e8",
+      "size": 3723694,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/newyear_2024/bg-2.png",
+      "bundleName": "loginbonus/event/newyear_2024",
+      "sha256": "4eaafd576af7d82d3853055b0df3d114847f149892623a788a4e61f10826e4e8",
+      "size": 3723694,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/newyear_2025/bg.png",
+      "bundleName": "loginbonus/event/newyear_2025",
+      "sha256": "8f0adb0af89de9751ed41756914f4d879ca322fbdf9efe706b64317dc3e63d80",
+      "size": 4336490,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/newyear_2025/bg-2.png",
+      "bundleName": "loginbonus/event/newyear_2025",
+      "sha256": "8f0adb0af89de9751ed41756914f4d879ca322fbdf9efe706b64317dc3e63d80",
+      "size": 4336490,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/newyear_2026/bg.png",
+      "bundleName": "loginbonus/event/newyear_2026",
+      "sha256": "6cb706ef879b25f433532a2453b7bbf78c53775ad085db15f88f2cb6b6017ec0",
+      "size": 3009923,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/newyear_2026/bg-2.png",
+      "bundleName": "loginbonus/event/newyear_2026",
+      "sha256": "6cb706ef879b25f433532a2453b7bbf78c53775ad085db15f88f2cb6b6017ec0",
+      "size": 3009923,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/persona5royal_collab_2025/bg.png",
+      "bundleName": "loginbonus/event/persona5royal_collab_2025",
+      "sha256": "93edd6b2dc74048cee8732caae38b49570853daff0ac0e68b8733b4c3184ee1e",
+      "size": 1617004,
+      "width": 2520,
+      "height": 1440
+    },
+    {
+      "path": "event/persona5royal_collab_2025/bg-2.png",
+      "bundleName": "loginbonus/event/persona5royal_collab_2025",
+      "sha256": "93edd6b2dc74048cee8732caae38b49570853daff0ac0e68b8733b4c3184ee1e",
+      "size": 1617004,
+      "width": 2520,
+      "height": 1440
+    },
+    {
+      "path": "event/sanrio_collab_2023/bg.png",
+      "bundleName": "loginbonus/event/sanrio_collab_2023",
+      "sha256": "459b14942cb95892e43de64c724800e4de5f8d9269a22b0d914cb8fc62f384a6",
+      "size": 2300224,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/sanrio_collab_2023/bg-2.png",
+      "bundleName": "loginbonus/event/sanrio_collab_2023",
+      "sha256": "29aebfe0f665a9892e5a57947f99b56436b8726c7555bfc1673b975030512b18",
+      "size": 2300511,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/sanrio_collab_2026/bg.png",
+      "bundleName": "loginbonus/event/sanrio_collab_2026",
+      "sha256": "7a184c0c96dcb459daa3e221b6ce047b446cccd39b3fd8ec3e7175a5addf3023",
+      "size": 2290145,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/sanrio_collab_2026/bg-2.png",
+      "bundleName": "loginbonus/event/sanrio_collab_2026",
+      "sha256": "7a184c0c96dcb459daa3e221b6ce047b446cccd39b3fd8ec3e7175a5addf3023",
+      "size": 2290145,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/the_music_style_collab_2026/bg.png",
+      "bundleName": "loginbonus/event/the_music_style_collab_2026",
+      "sha256": "e3cfab2795103fb19aa4dfd206248de0c482e09e7e152518eb8d6185137c993a",
+      "size": 3100940,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/the_music_style_collab_2026/bg-2.png",
+      "bundleName": "loginbonus/event/the_music_style_collab_2026",
+      "sha256": "e3cfab2795103fb19aa4dfd206248de0c482e09e7e152518eb8d6185137c993a",
+      "size": 3100940,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/touhouproject_collab_2025/bg.png",
+      "bundleName": "loginbonus/event/touhouproject_collab_2025",
+      "sha256": "f3d8fdef86779939efb81333ac0b9f3fdb12a9292ed27c6c6f2465dd51acd43e",
+      "size": 2825198,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/touhouproject_collab_2025/bg-2.png",
+      "bundleName": "loginbonus/event/touhouproject_collab_2025",
+      "sha256": "f3d8fdef86779939efb81333ac0b9f3fdb12a9292ed27c6c6f2465dd51acd43e",
+      "size": 2825198,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/valentine_2024/bg.png",
+      "bundleName": "loginbonus/event/valentine_2024",
+      "sha256": "81934f6cb21afdd93a393431c53a4d86b8282fe72632c13f21ade528c1b17321",
+      "size": 3354311,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/valentine_2024/bg-2.png",
+      "bundleName": "loginbonus/event/valentine_2024",
+      "sha256": "81934f6cb21afdd93a393431c53a4d86b8282fe72632c13f21ade528c1b17321",
+      "size": 3354311,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/valentine_2025/bg.png",
+      "bundleName": "loginbonus/event/valentine_2025",
+      "sha256": "7406a53f2e43945a46675f0dc73de46686e1be0cd5ac898e7bbde5bd80e2050a",
+      "size": 3914883,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/valentine_2025/bg-2.png",
+      "bundleName": "loginbonus/event/valentine_2025",
+      "sha256": "7406a53f2e43945a46675f0dc73de46686e1be0cd5ac898e7bbde5bd80e2050a",
+      "size": 3914883,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/valentine_2026/bg.png",
+      "bundleName": "loginbonus/event/valentine_2026",
+      "sha256": "05f7dc5dea8699628662d7ef36ff23e64e108e3bdf4d1af74357034ed372121f",
+      "size": 3383655,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/valentine_2026/bg-2.png",
+      "bundleName": "loginbonus/event/valentine_2026",
+      "sha256": "05f7dc5dea8699628662d7ef36ff23e64e108e3bdf4d1af74357034ed372121f",
+      "size": 3383655,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/whiteday_2024/bg.png",
+      "bundleName": "loginbonus/event/whiteday_2024",
+      "sha256": "3797f5887e0df81d72945266deb10520f63b5e68d75c2b003dfba3e7383e35e9",
+      "size": 3131607,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/whiteday_2024/bg-2.png",
+      "bundleName": "loginbonus/event/whiteday_2024",
+      "sha256": "3797f5887e0df81d72945266deb10520f63b5e68d75c2b003dfba3e7383e35e9",
+      "size": 3131607,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/whiteday_2025/bg.png",
+      "bundleName": "loginbonus/event/whiteday_2025",
+      "sha256": "ae6bf60e2b392461fdb00e5a9d7458dbfc5ecf296f63642dd0426a72a9bdbb72",
+      "size": 2722816,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/whiteday_2025/bg-2.png",
+      "bundleName": "loginbonus/event/whiteday_2025",
+      "sha256": "ae6bf60e2b392461fdb00e5a9d7458dbfc5ecf296f63642dd0426a72a9bdbb72",
+      "size": 2722816,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/whiteday_2026/bg.png",
+      "bundleName": "loginbonus/event/whiteday_2026",
+      "sha256": "0e104341678f5425faeebca271a7e0ad450e5155c4243642588902eaf55504f9",
+      "size": 3264590,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/whiteday_2026/bg-2.png",
+      "bundleName": "loginbonus/event/whiteday_2026",
+      "sha256": "0e104341678f5425faeebca271a7e0ad450e5155c4243642588902eaf55504f9",
+      "size": 3264590,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/world_3900_anniversary/bg.png",
+      "bundleName": "loginbonus/event/world_3900_anniversary",
+      "sha256": "ed29961f3cd3986eb3577e2388023b90eed6ae0a346866b046f33c0dc1265c6d",
+      "size": 3579865,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/world_3900_anniversary/bg-2.png",
+      "bundleName": "loginbonus/event/world_3900_anniversary",
+      "sha256": "ed29961f3cd3986eb3577e2388023b90eed6ae0a346866b046f33c0dc1265c6d",
+      "size": 3579865,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/world_3900_pre_anniversary/bg.png",
+      "bundleName": "loginbonus/event/world_3900_pre_anniversary",
+      "sha256": "3e0a83a276a750a83ab7bfe1f45de309b7b1b524dbd204bc9481e61142b4e65c",
+      "size": 4150127,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/world_3900_pre_anniversary/bg-2.png",
+      "bundleName": "loginbonus/event/world_3900_pre_anniversary",
+      "sha256": "3e0a83a276a750a83ab7bfe1f45de309b7b1b524dbd204bc9481e61142b4e65c",
+      "size": 4150127,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/world_championship_2024_spring/bg.png",
+      "bundleName": "loginbonus/event/world_championship_2024_spring",
+      "sha256": "f988e2b79dd3d379e83bb29e9e574248660f4b3cc27a853f8c57b039ea30b479",
+      "size": 2674553,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "event/world_championship_2024_spring/bg-2.png",
+      "bundleName": "loginbonus/event/world_championship_2024_spring",
+      "sha256": "f988e2b79dd3d379e83bb29e9e574248660f4b3cc27a853f8c57b039ea30b479",
+      "size": 2674553,
+      "width": 2338,
+      "height": 1440
+    },
+    {
+      "path": "normal/bg_light_sound.png",
+      "bundleName": "loginbonus/normal",
+      "sha256": "4565c2a1403794b0544b6c313e1f6835f2076c53b26c85970590a67541b29ba6",
+      "size": 3270354,
+      "width": 2048,
+      "height": 1170
+    },
+    {
+      "path": "normal/bg_street.png",
+      "bundleName": "loginbonus/normal",
+      "sha256": "53e4d7fbd70af0197163beb9452aecac4e10f98f4c799b6af521e854cef2baed",
+      "size": 3568737,
+      "width": 2048,
+      "height": 1170
+    },
+    {
+      "path": "normal/bg_light_sound-2.png",
+      "bundleName": "loginbonus/normal",
+      "sha256": "4565c2a1403794b0544b6c313e1f6835f2076c53b26c85970590a67541b29ba6",
+      "size": 3270354,
+      "width": 2048,
+      "height": 1170
+    },
+    {
+      "path": "normal/bg_piapro.png",
+      "bundleName": "loginbonus/normal",
+      "sha256": "aef042932ac9f9276787730a7d0dbdedc84ef2fd7f6ea4f3f278f0b183034b82",
+      "size": 2360315,
+      "width": 2048,
+      "height": 1170
+    },
+    {
+      "path": "normal/bg_idol.png",
+      "bundleName": "loginbonus/normal",
+      "sha256": "5b6541ae715ace1c41077e2d99ad6bbdfab61a4a4aaff66a7e5d15096807bc29",
+      "size": 3671598,
+      "width": 2048,
+      "height": 1170
+    },
+    {
+      "path": "normal/bg_piapro-2.png",
+      "bundleName": "loginbonus/normal",
+      "sha256": "aef042932ac9f9276787730a7d0dbdedc84ef2fd7f6ea4f3f278f0b183034b82",
+      "size": 2360315,
+      "width": 2048,
+      "height": 1170
+    },
+    {
+      "path": "normal/bg_idol-2.png",
+      "bundleName": "loginbonus/normal",
+      "sha256": "5b6541ae715ace1c41077e2d99ad6bbdfab61a4a4aaff66a7e5d15096807bc29",
+      "size": 3671598,
+      "width": 2048,
+      "height": 1170
+    },
+    {
+      "path": "normal/bg_street-2.png",
+      "bundleName": "loginbonus/normal",
+      "sha256": "53e4d7fbd70af0197163beb9452aecac4e10f98f4c799b6af521e854cef2baed",
+      "size": 3568737,
+      "width": 2048,
+      "height": 1170
+    },
+    {
+      "path": "normal/bg_theme_park.png",
+      "bundleName": "loginbonus/normal",
+      "sha256": "170e5a17fb7542f5306d89c49849ff4c9d3124c97a823df997bf70ac93a76b4c",
+      "size": 3761767,
+      "width": 2048,
+      "height": 1170
+    },
+    {
+      "path": "normal/bg_school_refusal.png",
+      "bundleName": "loginbonus/normal",
+      "sha256": "737907bf985b974f6e7f04725f368899fe37d5da53b251fdbf5426b6dbfdb1fa",
+      "size": 2789886,
+      "width": 2048,
+      "height": 1170
+    },
+    {
+      "path": "normal/bg_theme_park-2.png",
+      "bundleName": "loginbonus/normal",
+      "sha256": "170e5a17fb7542f5306d89c49849ff4c9d3124c97a823df997bf70ac93a76b4c",
+      "size": 3761767,
+      "width": 2048,
+      "height": 1170
+    },
+    {
+      "path": "normal/bg_school_refusal-2.png",
+      "bundleName": "loginbonus/normal",
+      "sha256": "737907bf985b974f6e7f04725f368899fe37d5da53b251fdbf5426b6dbfdb1fa",
+      "size": 2789886,
+      "width": 2048,
+      "height": 1170
+    }
+  ],
+  "bundles": [
+    {
+      "path": "bundles/loginbonus/additional_asset/add_5th_praise_login_01/bgm",
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_01/bgm",
+      "sha256": "e6faa51323307278d00fedc2c923c92be2cea6e68c5ab6128764bba0ead4e4a8",
+      "size": 479337
+    },
+    {
+      "path": "bundles/loginbonus/additional_asset/add_5th_praise_login_01/voice",
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_01/voice",
+      "sha256": "5fe01eba0ffad8c82ed066c953d3ce189781314d6273121b621691e6ad879cac",
+      "size": 17374
+    },
+    {
+      "path": "bundles/loginbonus/additional_asset/add_5th_praise_login_02/bgm",
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_02/bgm",
+      "sha256": "ad84a5781d6cfaf0a7a839693afdc00c3be9ce68427af70be4cb24859f93654e",
+      "size": 479317
+    },
+    {
+      "path": "bundles/loginbonus/additional_asset/add_5th_praise_login_02/voice",
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_02/voice",
+      "sha256": "846ba4e90e77abbaa1636ccae211f84bf06d045a73ddc5a701d03c84fcc69cff",
+      "size": 23158
+    },
+    {
+      "path": "bundles/loginbonus/additional_asset/add_5th_praise_login_03/bgm",
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_03/bgm",
+      "sha256": "1b88d74a5ab17844eaf0261dce7fa9a6adf1b28069c6a1729e61d9c909a3c5a4",
+      "size": 479338
+    },
+    {
+      "path": "bundles/loginbonus/additional_asset/add_5th_praise_login_03/voice",
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_03/voice",
+      "sha256": "07062b41967efecd96c8efce1e042fa6ee04fd7e82d013a6d1f66fbb47ef6144",
+      "size": 23814
+    },
+    {
+      "path": "bundles/loginbonus/additional_asset/add_5th_praise_login_04/bgm",
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_04/bgm",
+      "sha256": "bd2d89140c3a76b098cd77b1336fcb09b9737e4ecda5bc6fe8c8aef55ae32194",
+      "size": 479342
+    },
+    {
+      "path": "bundles/loginbonus/additional_asset/add_5th_praise_login_04/voice",
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_04/voice",
+      "sha256": "550058fcb419a895238cebb1255e14fbedb9b38f2b776866e8debb025bb16b9e",
+      "size": 22000
+    },
+    {
+      "path": "bundles/loginbonus/additional_asset/add_5th_praise_login_05/bgm",
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_05/bgm",
+      "sha256": "cbc0ac71bfd31cbc0936c6c133ec352ac7e004ed0afa5cb86a1c44aab37c0b8f",
+      "size": 479342
+    },
+    {
+      "path": "bundles/loginbonus/additional_asset/add_5th_praise_login_05/voice",
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_05/voice",
+      "sha256": "83c5a12fe27fdda937da673d7019c9347db43f35cb34fa222e581d190a76fca4",
+      "size": 26885
+    },
+    {
+      "path": "bundles/loginbonus/additional_asset/add_5th_praise_login_06/bgm",
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_06/bgm",
+      "sha256": "bea489461177ebec5d3c88f37f1b5e84a7aa76b7538693a784f83fda7cb26ec2",
+      "size": 479272
+    },
+    {
+      "path": "bundles/loginbonus/additional_asset/add_5th_praise_login_06/voice",
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_06/voice",
+      "sha256": "0919a9f61f8d306ece4172cfa0dee9ffdd84470842160c1a6887d73a1bd0ee55",
+      "size": 27881
+    },
+    {
+      "path": "bundles/loginbonus/additional_asset/add_5th_praise_login_07/bgm",
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_07/bgm",
+      "sha256": "b1ee868e533119ade54ba0b1af24ff4c0dd7a631d75be6848002e965d3d9cef0",
+      "size": 479271
+    },
+    {
+      "path": "bundles/loginbonus/additional_asset/add_5th_praise_login_07/voice",
+      "bundleName": "loginbonus/additional_asset/add_5th_praise_login_07/voice",
+      "sha256": "aaa3b7da64989259b401931ab3948b1a00baaf2b7626d87a806187535ffdfc34",
+      "size": 30900
+    },
+    {
+      "path": "bundles/loginbonus/beginner",
+      "bundleName": "loginbonus/beginner",
+      "sha256": "60e4d3bc5271fb666033d910c34a828b4972670afd712cf103b8ac49868af85c",
+      "size": 1223968
+    },
+    {
+      "path": "bundles/loginbonus/event/4-5th_anniversary",
+      "bundleName": "loginbonus/event/4-5th_anniversary",
+      "sha256": "3d049a1e2f7256ebf0fc2cc7d55ff2357b0c16b016ac0c012d40c89cc148d082",
+      "size": 1195492
+    },
+    {
+      "path": "bundles/loginbonus/event/4-5th_pre_anniversary",
+      "bundleName": "loginbonus/event/4-5th_pre_anniversary",
+      "sha256": "5fea99b4760fbcbe94fe89354b0c422176693e1e57946a0794c3db34dddb926b",
+      "size": 1250084
+    },
+    {
+      "path": "bundles/loginbonus/event/4th_anniversary",
+      "bundleName": "loginbonus/event/4th_anniversary",
+      "sha256": "32ca10d3fc9ae2278064c21c2d3822efc48dfb9d832fb9a1cd94c42f8ce9a403",
+      "size": 1303427
+    },
+    {
+      "path": "bundles/loginbonus/event/4th_anniversary_countdown_01",
+      "bundleName": "loginbonus/event/4th_anniversary_countdown_01",
+      "sha256": "07e1567348c53f25fca4e4c6609298bfaf280a15d22e26beb824d518f6512785",
+      "size": 1287996
+    },
+    {
+      "path": "bundles/loginbonus/event/4th_anniversary_countdown_02",
+      "bundleName": "loginbonus/event/4th_anniversary_countdown_02",
+      "sha256": "31edea2df36e994f4491dd8fceb68d91f9d0973aa3cf2de599975b6591cf00c9",
+      "size": 1287824
+    },
+    {
+      "path": "bundles/loginbonus/event/4th_anniversary_countdown_03",
+      "bundleName": "loginbonus/event/4th_anniversary_countdown_03",
+      "sha256": "353841cf365c73a67ad173351555cdebc0c85341ca8d2144edfbc441a85e0db8",
+      "size": 1291968
+    },
+    {
+      "path": "bundles/loginbonus/event/4th_present4you_001",
+      "bundleName": "loginbonus/event/4th_present4you_001",
+      "sha256": "ae2080a0d9b2fc01d2c295b9635363c624e35a9c7756d1465bff58e32418c57c",
+      "size": 1205605
+    },
+    {
+      "path": "bundles/loginbonus/event/4th_present4you_002",
+      "bundleName": "loginbonus/event/4th_present4you_002",
+      "sha256": "8d77e73f0753d85b736e0450ac7edeb35708a75785d4564008d9d2cb53e3a188",
+      "size": 1185600
+    },
+    {
+      "path": "bundles/loginbonus/event/4th_present4you_003",
+      "bundleName": "loginbonus/event/4th_present4you_003",
+      "sha256": "5b77f961081ff271793dff44e428115bdd24ead708091a1e49689b346c4c474c",
+      "size": 2158855
+    },
+    {
+      "path": "bundles/loginbonus/event/4th_present4you_004",
+      "bundleName": "loginbonus/event/4th_present4you_004",
+      "sha256": "fed282539f218303d3afe7cf24dcc6a867c25454b7fd8f34c6609c05235805b9",
+      "size": 2150062
+    },
+    {
+      "path": "bundles/loginbonus/event/4th_present4you_005",
+      "bundleName": "loginbonus/event/4th_present4you_005",
+      "sha256": "fcbde5d3e493a0e88397ef90edc8c8b5b2dd5569cee6dd6924d0682c636e0985",
+      "size": 2143684
+    },
+    {
+      "path": "bundles/loginbonus/event/5-5th_anniversary",
+      "bundleName": "loginbonus/event/5-5th_anniversary",
+      "sha256": "b410994de16066b4e356c8e55998959b9388d9a95b164c620e5292ae22a2a837",
+      "size": 1215630
+    },
+    {
+      "path": "bundles/loginbonus/event/5-5th_pre_anniversary",
+      "bundleName": "loginbonus/event/5-5th_pre_anniversary",
+      "sha256": "652f67b8569e40adba8219c53eef348ddc34052670a2758096c10e730be48cd9",
+      "size": 1192536
+    },
+    {
+      "path": "bundles/loginbonus/event/5th_anniversary",
+      "bundleName": "loginbonus/event/5th_anniversary",
+      "sha256": "b7341f3eb5f63cc6e7fe8f696be348c997cd4e4777d72caa23b127a118f23d43",
+      "size": 1359559
+    },
+    {
+      "path": "bundles/loginbonus/event/5th_anniversary_countdown_01",
+      "bundleName": "loginbonus/event/5th_anniversary_countdown_01",
+      "sha256": "00edaedfe4672ae2361cfa49d6b5254b2c1dea965cefc6de0ca965b9c300a95a",
+      "size": 1149449
+    },
+    {
+      "path": "bundles/loginbonus/event/5th_anniversary_countdown_02",
+      "bundleName": "loginbonus/event/5th_anniversary_countdown_02",
+      "sha256": "27598ac1a18bf152440d65a3d271e472bf6c597e6f073fed86f3effd8ef9d2cd",
+      "size": 1149354
+    },
+    {
+      "path": "bundles/loginbonus/event/5th_anniversary_countdown_03",
+      "bundleName": "loginbonus/event/5th_anniversary_countdown_03",
+      "sha256": "ba69c66e47a54a75438e2f84af04f9d49557828eda49c0f1971dcfd5d8750109",
+      "size": 1148910
+    },
+    {
+      "path": "bundles/loginbonus/event/5th_praise_login_01_00",
+      "bundleName": "loginbonus/event/5th_praise_login_01_00",
+      "sha256": "896da6fafd6609f20909f1e95b0f60758821f15acd14caa38d46f89f3c73965c",
+      "size": 1249034
+    },
+    {
+      "path": "bundles/loginbonus/event/5th_praise_login_01_01",
+      "bundleName": "loginbonus/event/5th_praise_login_01_01",
+      "sha256": "a64dc6da876f504d24a1fa881217d955457b09d2622f79e433baf5b3344634d1",
+      "size": 1246649
+    },
+    {
+      "path": "bundles/loginbonus/event/5th_praise_login_01_02",
+      "bundleName": "loginbonus/event/5th_praise_login_01_02",
+      "sha256": "c389177866dd02a235509c556bff91b236b4ad1b71579cfe54fa16230ce7416f",
+      "size": 1251948
+    },
+    {
+      "path": "bundles/loginbonus/event/5th_praise_login_01_03",
+      "bundleName": "loginbonus/event/5th_praise_login_01_03",
+      "sha256": "89262d8dec3e06fa653eeaa9fd89b6fd403f36784b2f2838e76e2a85e6d8789f",
+      "size": 1249147
+    },
+    {
+      "path": "bundles/loginbonus/event/5th_praise_login_02_00",
+      "bundleName": "loginbonus/event/5th_praise_login_02_00",
+      "sha256": "038866a5866232ff8472cd8d524088937b93562c0fbc88261d4750724e521f2c",
+      "size": 1248444
+    },
+    {
+      "path": "bundles/loginbonus/event/5th_praise_login_02_01",
+      "bundleName": "loginbonus/event/5th_praise_login_02_01",
+      "sha256": "576ea2db5a9a8bc64df29d7ec7b4ff9322d49d1b5a7072d975d037ab1bb8b71f",
+      "size": 1252169
+    },
+    {
+      "path": "bundles/loginbonus/event/5th_praise_login_02_02",
+      "bundleName": "loginbonus/event/5th_praise_login_02_02",
+      "sha256": "f501bb4b6ba6d261a500ec5f9123174737c7d2692e63c313e00c0775fc06b8a7",
+      "size": 1248861
+    },
+    {
+      "path": "bundles/loginbonus/event/5th_praise_login_02_03",
+      "bundleName": "loginbonus/event/5th_praise_login_02_03",
+      "sha256": "ac57fe66941b2a2f0eabfa394d61974d4328c5cea474c29062f0f197d5a99c57",
+      "size": 1246617
+    },
+    {
+      "path": "bundles/loginbonus/event/5th_praise_login_03_00",
+      "bundleName": "loginbonus/event/5th_praise_login_03_00",
+      "sha256": "eed772ec956cfd4124cb3963fb8a7e513bb6fea57f5df13e5ad81f8bdc356c24",
+      "size": 1252602
+    },
+    {
+      "path": "bundles/loginbonus/event/5th_praise_login_03_01",
+      "bundleName": "loginbonus/event/5th_praise_login_03_01",
+      "sha256": "24cbc39d3409d592bcdb3f038d6cbd060c327103467e3652081c122deb5e2e3b",
+      "size": 1248412
+    },
+    {
+      "path": "bundles/loginbonus/event/5th_praise_login_03_02",
+      "bundleName": "loginbonus/event/5th_praise_login_03_02",
+      "sha256": "94e6a49fb503989afa73f297e867e26cc433f09ecca5ecae500c73ca7900bde2",
+      "size": 1246617
+    },
+    {
+      "path": "bundles/loginbonus/event/5th_praise_login_03_03",
+      "bundleName": "loginbonus/event/5th_praise_login_03_03",
+      "sha256": "ad0697c5a26eda649848b1411ed669d1f9b1eb9c82b4c03f54bf4250a3c9989f",
+      "size": 1251948
+    },
+    {
+      "path": "bundles/loginbonus/event/5th_praise_login_04_00",
+      "bundleName": "loginbonus/event/5th_praise_login_04_00",
+      "sha256": "f98ed64af69a84298cfb119aa8a33c5351f9bac5fbeb3c3c3fc41eb5f629f994",
+      "size": 1247907
+    },
+    {
+      "path": "bundles/loginbonus/event/5th_praise_login_04_01",
+      "bundleName": "loginbonus/event/5th_praise_login_04_01",
+      "sha256": "fe542f6ed91e8ac8eb0c24c90a0c27b4cd367d83e5ea33ebfb53a1b4629c3768",
+      "size": 1246387
+    },
+    {
+      "path": "bundles/loginbonus/event/5th_praise_login_04_02",
+      "bundleName": "loginbonus/event/5th_praise_login_04_02",
+      "sha256": "1b5e306e3f049ad8cd55c522ac4a5d26764990b811dc14a9877dc1292f25e433",
+      "size": 1248839
+    },
+    {
+      "path": "bundles/loginbonus/event/5th_praise_login_04_03",
+      "bundleName": "loginbonus/event/5th_praise_login_04_03",
+      "sha256": "65939411074e8f3e9190a74a3be3d2af73a3bef38e55a20ccc11ba0179128ea5",
+      "size": 1248411
+    },
+    {
+      "path": "bundles/loginbonus/event/5th_praise_login_05_00",
+      "bundleName": "loginbonus/event/5th_praise_login_05_00",
+      "sha256": "0c21cdbb9866749db5be8ac1a68ad4c18353e2b713f038a2c8f7f63697fed6a5",
+      "size": 1246427
+    },
+    {
+      "path": "bundles/loginbonus/event/5th_praise_login_05_01",
+      "bundleName": "loginbonus/event/5th_praise_login_05_01",
+      "sha256": "b93f1aa055f2ad05904d65f82f091a89a22ac9151156425098f0f87af675b4de",
+      "size": 1252586
+    },
+    {
+      "path": "bundles/loginbonus/event/5th_praise_login_05_02",
+      "bundleName": "loginbonus/event/5th_praise_login_05_02",
+      "sha256": "156cfc07ead6eb79e672a02d208ed55c29786ec63df8ab23e4ca93608cc852b7",
+      "size": 1249126
+    },
+    {
+      "path": "bundles/loginbonus/event/5th_praise_login_05_03",
+      "bundleName": "loginbonus/event/5th_praise_login_05_03",
+      "sha256": "fcad0448a830611d247d3d7787f162ed666ada332458463b993fbb9340d3a5d9",
+      "size": 1251922
+    },
+    {
+      "path": "bundles/loginbonus/event/5th_praise_login_06_00",
+      "bundleName": "loginbonus/event/5th_praise_login_06_00",
+      "sha256": "eca83773c82951bbe3580b9056d588c2766aaf8fde3ecadf6e391f605c9b1e0c",
+      "size": 1249289
+    },
+    {
+      "path": "bundles/loginbonus/event/5th_praise_login_06_01",
+      "bundleName": "loginbonus/event/5th_praise_login_06_01",
+      "sha256": "6da530ff12ead139e286dea1a49054eb06480d9acacf7ebf659c0c04942c10d5",
+      "size": 1252586
+    },
+    {
+      "path": "bundles/loginbonus/event/5th_praise_login_06_02",
+      "bundleName": "loginbonus/event/5th_praise_login_06_02",
+      "sha256": "bcffd7cfa5e67db9cf63629934b3587a8ea9b60e97f4b3c9099d9b1d3a782ddd",
+      "size": 1248428
+    },
+    {
+      "path": "bundles/loginbonus/event/5th_praise_login_06_03",
+      "bundleName": "loginbonus/event/5th_praise_login_06_03",
+      "sha256": "68d064702253d1eaa04cfaeacb6507c16decf8e31b1914f46ce017bd17b2a7a2",
+      "size": 1248861
+    },
+    {
+      "path": "bundles/loginbonus/event/5th_praise_login_07_00",
+      "bundleName": "loginbonus/event/5th_praise_login_07_00",
+      "sha256": "8a72452cc19c1673c331faed55a6685fa73252b72389709d66bc458449503dd8",
+      "size": 1246649
+    },
+    {
+      "path": "bundles/loginbonus/event/5th_praise_login_07_01",
+      "bundleName": "loginbonus/event/5th_praise_login_07_01",
+      "sha256": "f1a9ab701a792b0730ed804d1ef3f3453cf64667c09de0aafd1f94cb80beb32e",
+      "size": 1249150
+    },
+    {
+      "path": "bundles/loginbonus/event/5th_praise_login_07_02",
+      "bundleName": "loginbonus/event/5th_praise_login_07_02",
+      "sha256": "cab53440f3c6c7d5946c5685fc5a286e2a1b2aaed4c1cf7da7ece22cc666cfd9",
+      "size": 1248412
+    },
+    {
+      "path": "bundles/loginbonus/event/5th_praise_login_07_03",
+      "bundleName": "loginbonus/event/5th_praise_login_07_03",
+      "sha256": "86d248f138b0b89141cb71fcb3fafa8cd84fcc3b9f6fca8d93ed32f7b1ad0b36",
+      "size": 1252169
+    },
+    {
+      "path": "bundles/loginbonus/event/6th_anniversary",
+      "bundleName": "loginbonus/event/6th_anniversary",
+      "sha256": "316af2140d04bacd0ad31e30a812710a83c11a4052bd6f696627d3410e23f6a4",
+      "size": 1308114
+    },
+    {
+      "path": "bundles/loginbonus/event/6th_anniversary_countdown_01",
+      "bundleName": "loginbonus/event/6th_anniversary_countdown_01",
+      "sha256": "a7c0611883da8353470597d56b7d86a9276ecb9aef34c948dcdad10a9505b04f",
+      "size": 1179563
+    },
+    {
+      "path": "bundles/loginbonus/event/6th_anniversary_countdown_02",
+      "bundleName": "loginbonus/event/6th_anniversary_countdown_02",
+      "sha256": "bce8394c31323ed786a07ddb2f62f72489b0c3082bd601844483b012edc4f64e",
+      "size": 1179468
+    },
+    {
+      "path": "bundles/loginbonus/event/6th_anniversary_countdown_03",
+      "bundleName": "loginbonus/event/6th_anniversary_countdown_03",
+      "sha256": "cbe6c523eced9ce0760ba8546e911608c24ee7e26791444763b543d91e4896a8",
+      "size": 1179031
+    },
+    {
+      "path": "bundles/loginbonus/event/akuno_collab_revival_2025",
+      "bundleName": "loginbonus/event/akuno_collab_revival_2025",
+      "sha256": "9ac03c7f6702be9ab5fb7c35eed2b482c024c392a01d2842432feffc2e0752bf",
+      "size": 1444994
+    },
+    {
+      "path": "bundles/loginbonus/event/championship_2025",
+      "bundleName": "loginbonus/event/championship_2025",
+      "sha256": "e42404036a6d7512f57cf8fb5716d194ac7c65cd8914f7d868c0f57ffd0d9d3b",
+      "size": 1164429
+    },
+    {
+      "path": "bundles/loginbonus/event/championship_2026",
+      "bundleName": "loginbonus/event/championship_2026",
+      "sha256": "5e289f32c7c3fc3d82449668037d602010dd196a689abca9eb87b1183feaa7d5",
+      "size": 619200
+    },
+    {
+      "path": "bundles/loginbonus/event/christmas_2023",
+      "bundleName": "loginbonus/event/christmas_2023",
+      "sha256": "184199c0332c022fd790181c598adb768acb2f94f3e796b8758dc18ae5dd14c1",
+      "size": 1259164
+    },
+    {
+      "path": "bundles/loginbonus/event/christmas_2024",
+      "bundleName": "loginbonus/event/christmas_2024",
+      "sha256": "3a384c91ed12dc2a22bfbbfe3fd87137805832e6e70236ec2cbee6c3d59d950f",
+      "size": 1362315
+    },
+    {
+      "path": "bundles/loginbonus/event/christmas_2025",
+      "bundleName": "loginbonus/event/christmas_2025",
+      "sha256": "028bb45bb9d11a68e0827a6ec1b70e7c9ec5bb31c43118442760b7008d7c9744",
+      "size": 1255832
+    },
+    {
+      "path": "bundles/loginbonus/event/cinema_logincp_2025",
+      "bundleName": "loginbonus/event/cinema_logincp_2025",
+      "sha256": "03f11c1a8952625763ca08f134ba4d9297c2530211c1b9cf1724bacb6ea4be2f",
+      "size": 1293050
+    },
+    {
+      "path": "bundles/loginbonus/event/compass_collabo_2026",
+      "bundleName": "loginbonus/event/compass_collabo_2026",
+      "sha256": "df10be49af5eefff5c26d3bb90934adaa9839773613bf86a3b72e2b7948c0f99",
+      "size": 401643
+    },
+    {
+      "path": "bundles/loginbonus/event/countdown_2023",
+      "bundleName": "loginbonus/event/countdown_2023",
+      "sha256": "2cb39ade786c5bcd20ba8892a9ec742584772e7b516de184731f6bbb4ce88b00",
+      "size": 1385580
+    },
+    {
+      "path": "bundles/loginbonus/event/countdown_2025",
+      "bundleName": "loginbonus/event/countdown_2025",
+      "sha256": "d3d14b9b85192edfef8ee053f105b9620bc89a680c10c63f74d00e2037cc4c96",
+      "size": 1122853
+    },
+    {
+      "path": "bundles/loginbonus/event/countdown_2026",
+      "bundleName": "loginbonus/event/countdown_2026",
+      "sha256": "4a853fd15ed43092dcb1512320b95aead7f3955a708375db6766decb6c477321",
+      "size": 1225559
+    },
+    {
+      "path": "bundles/loginbonus/event/countdown_connectlive_000_joint_lon_vbs_01",
+      "bundleName": "loginbonus/event/countdown_connectlive_000_joint_lon_vbs_01",
+      "sha256": "e231f6abbfb49e9c1cc93f44dd6d81109f62eb0933780ce5396951475b331bd9",
+      "size": 1139649
+    },
+    {
+      "path": "bundles/loginbonus/event/countdown_connectlive_000_joint_lon_vbs_02",
+      "bundleName": "loginbonus/event/countdown_connectlive_000_joint_lon_vbs_02",
+      "sha256": "e14e76868596f50f223a38bf17b089460d1115fa517a3237f0d276fdd771a143",
+      "size": 1139208
+    },
+    {
+      "path": "bundles/loginbonus/event/countdown_connectlive_000_joint_lon_vbs_03",
+      "bundleName": "loginbonus/event/countdown_connectlive_000_joint_lon_vbs_03",
+      "sha256": "d2f95bd06424bd9411739b40766679eb6a86eedbad5abf31ecde108c0c998faa",
+      "size": 1141396
+    },
+    {
+      "path": "bundles/loginbonus/event/countdown_connectlive_000_joint_mm_wd_01",
+      "bundleName": "loginbonus/event/countdown_connectlive_000_joint_mm_wd_01",
+      "sha256": "e183a7efbafb877abe2dd759d1bb24d03ee9c77d9bcba281b661c837159d9ebd",
+      "size": 1233352
+    },
+    {
+      "path": "bundles/loginbonus/event/countdown_connectlive_000_joint_mm_wd_02",
+      "bundleName": "loginbonus/event/countdown_connectlive_000_joint_mm_wd_02",
+      "sha256": "71a5a91e2ad7961c7348eed74fc7c423a085bf907e6d9442d35fa4857b45fb75",
+      "size": 1232875
+    },
+    {
+      "path": "bundles/loginbonus/event/countdown_connectlive_000_joint_mm_wd_03",
+      "bundleName": "loginbonus/event/countdown_connectlive_000_joint_mm_wd_03",
+      "sha256": "e6fc45be1e90cbbf90be39f4b8a5bee20340c017c429f528f23a0bfa4af48060",
+      "size": 1234792
+    },
+    {
+      "path": "bundles/loginbonus/event/countdown_connectlive_000_joint_nc_vs_01",
+      "bundleName": "loginbonus/event/countdown_connectlive_000_joint_nc_vs_01",
+      "sha256": "0a4c35fd6eed1d116bfec46e05050585c0369d92b269ad3589b60f0161aaaeb8",
+      "size": 1142680
+    },
+    {
+      "path": "bundles/loginbonus/event/countdown_connectlive_000_joint_nc_vs_02",
+      "bundleName": "loginbonus/event/countdown_connectlive_000_joint_nc_vs_02",
+      "sha256": "aa976a60af9f6ee1ae162eaf93341ede61bd9551332c09850761152f43b03aaa",
+      "size": 1141967
+    },
+    {
+      "path": "bundles/loginbonus/event/countdown_connectlive_000_joint_nc_vs_03",
+      "bundleName": "loginbonus/event/countdown_connectlive_000_joint_nc_vs_03",
+      "sha256": "37e1507c9d14cfbda34b8f8aef1410506c420bbf782b63f09b162c2cd3559e4a",
+      "size": 1144206
+    },
+    {
+      "path": "bundles/loginbonus/event/countdown_connectlive_007_joint_sp_01",
+      "bundleName": "loginbonus/event/countdown_connectlive_007_joint_sp_01",
+      "sha256": "5db33b9d3e4d58eadf07476e534f16c108867a581a5842979dfd9eef82168e1a",
+      "size": 858395
+    },
+    {
+      "path": "bundles/loginbonus/event/countdown_connectlive_007_joint_sp_02",
+      "bundleName": "loginbonus/event/countdown_connectlive_007_joint_sp_02",
+      "sha256": "1203de85eda13b336b4827d6e49028e2b301e2d7b9cd14eff2e3306b73c0cc06",
+      "size": 857980
+    },
+    {
+      "path": "bundles/loginbonus/event/countdown_connectlive_007_joint_sp_03",
+      "bundleName": "loginbonus/event/countdown_connectlive_007_joint_sp_03",
+      "sha256": "0fc3f3ad13f8ed0aa681bc8968eb0e0c993496fa1d610cb29f26ace22ee9e4e1",
+      "size": 859979
+    },
+    {
+      "path": "bundles/loginbonus/event/countdown_connectlive_008_joint_sp_01",
+      "bundleName": "loginbonus/event/countdown_connectlive_008_joint_sp_01",
+      "sha256": "678be2065e9801615c69ad4a341339f6a87f0ad709123b9e6b3e5f0492924df2",
+      "size": 1292079
+    },
+    {
+      "path": "bundles/loginbonus/event/countdown_connectlive_008_joint_sp_02",
+      "bundleName": "loginbonus/event/countdown_connectlive_008_joint_sp_02",
+      "sha256": "e76ce68aa634544355c81eb39f5d113cfe8dcfd31d93700b3a0d9da92b761bfd",
+      "size": 1291650
+    },
+    {
+      "path": "bundles/loginbonus/event/countdown_connectlive_008_joint_sp_03",
+      "bundleName": "loginbonus/event/countdown_connectlive_008_joint_sp_03",
+      "sha256": "75571036a0f90349d8a8c4914e9b674a819679b1bce1f23cb9518d60227f2d2f",
+      "size": 1293168
+    },
+    {
+      "path": "bundles/loginbonus/event/countdown_connectlive_008_joint_sp_04",
+      "bundleName": "loginbonus/event/countdown_connectlive_008_joint_sp_04",
+      "sha256": "cb236da1662b0a8b2d2d6e4e06e43c1f0ba7de2c252dd65e0c40ec66a7a2b938",
+      "size": 1293315
+    },
+    {
+      "path": "bundles/loginbonus/event/countdown_connectlive_010_joint_sp_01",
+      "bundleName": "loginbonus/event/countdown_connectlive_010_joint_sp_01",
+      "sha256": "808fb890563a12ecc554bfbc19a80f3ae08524546082e1969202f2c36db128a3",
+      "size": 1400169
+    },
+    {
+      "path": "bundles/loginbonus/event/countdown_connectlive_010_joint_sp_02",
+      "bundleName": "loginbonus/event/countdown_connectlive_010_joint_sp_02",
+      "sha256": "fb9686c9d2308ba39aa4bebbed7e7e6e6ee9249fec39e1863c7d11595953668b",
+      "size": 1399671
+    },
+    {
+      "path": "bundles/loginbonus/event/countdown_connectlive_010_joint_sp_03",
+      "bundleName": "loginbonus/event/countdown_connectlive_010_joint_sp_03",
+      "sha256": "d7b254e2dcb03d922dbb5ee13d7bf62ed124b00dce74cdb3a57c78925b60db74",
+      "size": 1400540
+    },
+    {
+      "path": "bundles/loginbonus/event/countdown_connectlive_010_joint_sp_04",
+      "bundleName": "loginbonus/event/countdown_connectlive_010_joint_sp_04",
+      "sha256": "22edc54bf45ab4121c15d808201fb18d5b04452f6541d205da75c2b34787e392",
+      "size": 1400762
+    },
+    {
+      "path": "bundles/loginbonus/event/dc_tieup_2026",
+      "bundleName": "loginbonus/event/dc_tieup_2026",
+      "sha256": "c4f395d83904310e6618af27f28feb132aa0d0b184ca51e04b28f6e59f223e17",
+      "size": 1019122
+    },
+    {
+      "path": "bundles/loginbonus/event/egg_collab_2025",
+      "bundleName": "loginbonus/event/egg_collab_2025",
+      "sha256": "607e923487d790c548ec5f13621e73b2b37af99e3b6775e69522359abef5f038",
+      "size": 1153986
+    },
+    {
+      "path": "bundles/loginbonus/event/ensemble_collab_2025",
+      "bundleName": "loginbonus/event/ensemble_collab_2025",
+      "sha256": "3d838d0cf422dc2711fb8f932a0939198556ff552bca8c79408aa1590b84923e",
+      "size": 1141195
+    },
+    {
+      "path": "bundles/loginbonus/event/ensemble_collab_2026",
+      "bundleName": "loginbonus/event/ensemble_collab_2026",
+      "sha256": "3486847e244d67a20dfc933ba8322b807deaac1e9c85168269dd3005727c8a1c",
+      "size": 1141199
+    },
+    {
+      "path": "bundles/loginbonus/event/event",
+      "bundleName": "loginbonus/event/event",
+      "sha256": "6bce1830cea2481a908ca100dcb8ec542b307221ba857b62341d509a57fe9d6d",
+      "size": 1340536
+    },
+    {
+      "path": "bundles/loginbonus/event/gw_2024",
+      "bundleName": "loginbonus/event/gw_2024",
+      "sha256": "f441cf70ed7c4208633ef07488ce0c304442e8b4794b70bd1478f4268e6b4acd",
+      "size": 1288572
+    },
+    {
+      "path": "bundles/loginbonus/event/gw_2025",
+      "bundleName": "loginbonus/event/gw_2025",
+      "sha256": "22d662e85ea91e8d0ec192574f05c2504cef76e174ac34746c8af4ee033cd6f9",
+      "size": 987313
+    },
+    {
+      "path": "bundles/loginbonus/event/gw_2026",
+      "bundleName": "loginbonus/event/gw_2026",
+      "sha256": "ff133f9c257554cf88a6e8332e1082dd781dc18b19b2ce72d2ee6f4ed6290ccc",
+      "size": 1108517
+    },
+    {
+      "path": "bundles/loginbonus/event/halloween_2023",
+      "bundleName": "loginbonus/event/halloween_2023",
+      "sha256": "5b3650507cf03966d2017bbc044f9ab5e1e340c2f4ba26bd11461b0d5a6ed8c4",
+      "size": 1257314
+    },
+    {
+      "path": "bundles/loginbonus/event/halloween_2024",
+      "bundleName": "loginbonus/event/halloween_2024",
+      "sha256": "230d73d9b15c25aee67e21772e3f93d9e4361a61f76f79d6c46662d427bf4abf",
+      "size": 1415100
+    },
+    {
+      "path": "bundles/loginbonus/event/halloween_2025",
+      "bundleName": "loginbonus/event/halloween_2025",
+      "sha256": "01424962a1fa06f0a8a48513e58ab46aa9f4e2201e19ddd4e4a440561764046c",
+      "size": 1368022
+    },
+    {
+      "path": "bundles/loginbonus/event/halloween_2026",
+      "bundleName": "loginbonus/event/halloween_2026",
+      "sha256": "8877c38ade55329cba3f73f6e06c896e03dbb216cdcc0ead2c2a345cc2d7aaa2",
+      "size": 1282379
+    },
+    {
+      "path": "bundles/loginbonus/event/magicalmirai_2024",
+      "bundleName": "loginbonus/event/magicalmirai_2024",
+      "sha256": "fd17c1a91005fc240e613d72577766f06b0405c9082bc51039d550467be2455c",
+      "size": 1127821
+    },
+    {
+      "path": "bundles/loginbonus/event/magicalmirai_2025",
+      "bundleName": "loginbonus/event/magicalmirai_2025",
+      "sha256": "f94039b8b67d68662b14e6d8710165f77f0bc711473110eb427d25569e4e6b3a",
+      "size": 1333507
+    },
+    {
+      "path": "bundles/loginbonus/event/magicalmirai_2026",
+      "bundleName": "loginbonus/event/magicalmirai_2026",
+      "sha256": "ce0221ca78812ddfc930e0513f6bbea124476f2a5cfd6d88e43c2e60722a8cdb",
+      "size": 1192059
+    },
+    {
+      "path": "bundles/loginbonus/event/memorieseevent_1_2026",
+      "bundleName": "loginbonus/event/memorieseevent_1_2026",
+      "sha256": "870c8c641ea1e0e467ff9b843af144e4b5b8c44d6544527b3cf5e90112119974",
+      "size": 1288703
+    },
+    {
+      "path": "bundles/loginbonus/event/memorieseevent_2_2026",
+      "bundleName": "loginbonus/event/memorieseevent_2_2026",
+      "sha256": "cf5a0fbe57e6a17c0a53a15d46dae982f7b42c1aa05ca680e5fbbb766ecfbfd5",
+      "size": 1313584
+    },
+    {
+      "path": "bundles/loginbonus/event/memorieseevent_3_2026",
+      "bundleName": "loginbonus/event/memorieseevent_3_2026",
+      "sha256": "d6cb857c8d21d08c25dccb8cc4d56cf5471eec2882c15a99e55acd254dc871fe",
+      "size": 1300371
+    },
+    {
+      "path": "bundles/loginbonus/event/memorieseevent_4_2026",
+      "bundleName": "loginbonus/event/memorieseevent_4_2026",
+      "sha256": "b9ae658d4ea83f4dbb5f54b0fb35ca93b5073b55df98207fcb5e72dd9f1795f4",
+      "size": 1201361
+    },
+    {
+      "path": "bundles/loginbonus/event/mikusday_2024",
+      "bundleName": "loginbonus/event/mikusday_2024",
+      "sha256": "b52cc347b04894e1800674a5ed41344cb277e43e8a0a77433227d724b3a682ae",
+      "size": 1337486
+    },
+    {
+      "path": "bundles/loginbonus/event/mikusday_2025",
+      "bundleName": "loginbonus/event/mikusday_2025",
+      "sha256": "1cbece05397bdc30114e364402ab776b93abafcc4a51d570e661f8398b970e6d",
+      "size": 1393724
+    },
+    {
+      "path": "bundles/loginbonus/event/mikusday_2026",
+      "bundleName": "loginbonus/event/mikusday_2026",
+      "sha256": "9f377212a39f91845ff3efd9ef3f5d88742451bb677f143f6929b3f9e777e2f0",
+      "size": 1218805
+    },
+    {
+      "path": "bundles/loginbonus/event/movie_countdown_01",
+      "bundleName": "loginbonus/event/movie_countdown_01",
+      "sha256": "c673a262c1987938e5bd5e3c39eb3a69b08cc2e266f47f774586f5b675527699",
+      "size": 1063432
+    },
+    {
+      "path": "bundles/loginbonus/event/movie_countdown_02",
+      "bundleName": "loginbonus/event/movie_countdown_02",
+      "sha256": "873e00e200da09e4157ac9baf2f13dc78772f2027a66ef8261563a1e1f4744b3",
+      "size": 1067137
+    },
+    {
+      "path": "bundles/loginbonus/event/movie_countdown_03",
+      "bundleName": "loginbonus/event/movie_countdown_03",
+      "sha256": "c7e9298750031731d0fff1bc4cf49a676b6ddc509d782af1d31f361d33ebfa99",
+      "size": 1074278
+    },
+    {
+      "path": "bundles/loginbonus/event/movie_countdown_04",
+      "bundleName": "loginbonus/event/movie_countdown_04",
+      "sha256": "8f2decf87348121366302765fb10613e384a01a5c9659c3d32683ecd5f111eb5",
+      "size": 1047072
+    },
+    {
+      "path": "bundles/loginbonus/event/movie_countdown_05",
+      "bundleName": "loginbonus/event/movie_countdown_05",
+      "sha256": "c16f250db3a7167b478094adf5ce8c9b75b8ebed02e8e8b7fe69ff22923addf3",
+      "size": 1063236
+    },
+    {
+      "path": "bundles/loginbonus/event/movie_countdown_06",
+      "bundleName": "loginbonus/event/movie_countdown_06",
+      "sha256": "7793fbdcadd948359b3c805c8b5aafd55ac54938119bd0143ebf5d7e215e8b3b",
+      "size": 1154849
+    },
+    {
+      "path": "bundles/loginbonus/event/newyear_2024",
+      "bundleName": "loginbonus/event/newyear_2024",
+      "sha256": "3b0ce3d7411c2b4cf09b09aef3b1b40600775f5df1913a4664bc928ecc743dd9",
+      "size": 1318053
+    },
+    {
+      "path": "bundles/loginbonus/event/newyear_2025",
+      "bundleName": "loginbonus/event/newyear_2025",
+      "sha256": "d497b45b3ea27534aa93e6397026bd2e177d28949ef01c06fd257ddfbc0123dc",
+      "size": 1360996
+    },
+    {
+      "path": "bundles/loginbonus/event/newyear_2026",
+      "bundleName": "loginbonus/event/newyear_2026",
+      "sha256": "95a34b8c1dfaa2a727e114a7c0da32be49237447cf5c485b0dca00f9b35ec99a",
+      "size": 1306007
+    },
+    {
+      "path": "bundles/loginbonus/event/persona5royal_collab_2025",
+      "bundleName": "loginbonus/event/persona5royal_collab_2025",
+      "sha256": "318392d90206c3c9c8a4668d6e53c32685d8fa37965bb27e8428a7427c82e613",
+      "size": 560657
+    },
+    {
+      "path": "bundles/loginbonus/event/sanrio_collab_2023",
+      "bundleName": "loginbonus/event/sanrio_collab_2023",
+      "sha256": "eaa3fadecd9a23b525d41be0337665ecaa06089b798181c5d9e7f5594d143c3d",
+      "size": 1019389
+    },
+    {
+      "path": "bundles/loginbonus/event/sanrio_collab_2026",
+      "bundleName": "loginbonus/event/sanrio_collab_2026",
+      "sha256": "eedee4bc46d3106668b2e17f5d30a929446dda83d9644dcc8907ea8b5fe9f6ab",
+      "size": 1033540
+    },
+    {
+      "path": "bundles/loginbonus/event/the_music_style_collab_2026",
+      "bundleName": "loginbonus/event/the_music_style_collab_2026",
+      "sha256": "086b791a5a84de75ccd4dcaf7a93da1b4af98e3bcf20f69d5f8a864efd287738",
+      "size": 1105946
+    },
+    {
+      "path": "bundles/loginbonus/event/touhouproject_collab_2025",
+      "bundleName": "loginbonus/event/touhouproject_collab_2025",
+      "sha256": "f1d50ddcb3b6cc0d23ae3fa0a204f1279fb678925053336b99b1c437926e27d2",
+      "size": 1152775
+    },
+    {
+      "path": "bundles/loginbonus/event/valentine_2024",
+      "bundleName": "loginbonus/event/valentine_2024",
+      "sha256": "c55d0fad349958feab198ee35cb4ee5f2e93d29c34b6613147a1398605332d91",
+      "size": 1289792
+    },
+    {
+      "path": "bundles/loginbonus/event/valentine_2025",
+      "bundleName": "loginbonus/event/valentine_2025",
+      "sha256": "b48cc104039c3ef76f035c29fc18474b5e27e33ac9f1103b7eb2fabb4464190f",
+      "size": 1358486
+    },
+    {
+      "path": "bundles/loginbonus/event/valentine_2026",
+      "bundleName": "loginbonus/event/valentine_2026",
+      "sha256": "28a2a10af96507c33026172fdf6bdf3dd1980fd65ea3642b281691daf1ea4432",
+      "size": 1226228
+    },
+    {
+      "path": "bundles/loginbonus/event/whiteday_2024",
+      "bundleName": "loginbonus/event/whiteday_2024",
+      "sha256": "0e2f6d28f1db2ba2a8f4148af72b080c152a4a4b5689e274229e9a10e1242c26",
+      "size": 1243046
+    },
+    {
+      "path": "bundles/loginbonus/event/whiteday_2025",
+      "bundleName": "loginbonus/event/whiteday_2025",
+      "sha256": "dbf85757b33bd90b9c80161963ddbcc224ee153e5ddee329de7b153cafd85c3c",
+      "size": 1232746
+    },
+    {
+      "path": "bundles/loginbonus/event/whiteday_2026",
+      "bundleName": "loginbonus/event/whiteday_2026",
+      "sha256": "9258d07b46e83128512fae73658ec948f0c01e2924dc8a7f2f3c327268dd009c",
+      "size": 1247660
+    },
+    {
+      "path": "bundles/loginbonus/event/world_3900_anniversary",
+      "bundleName": "loginbonus/event/world_3900_anniversary",
+      "sha256": "e9452630e5a4b361beb52f16abe256b8e7c73db3b97212bf99c83199972894f4",
+      "size": 1272347
+    },
+    {
+      "path": "bundles/loginbonus/event/world_3900_pre_anniversary",
+      "bundleName": "loginbonus/event/world_3900_pre_anniversary",
+      "sha256": "93b6e4557e3a6b24e94ac275e0df0f1deac73a35013c207a2d5440b93603f15b",
+      "size": 1297270
+    },
+    {
+      "path": "bundles/loginbonus/event/world_championship_2024_spring",
+      "bundleName": "loginbonus/event/world_championship_2024_spring",
+      "sha256": "053cc1d85fb7350b4deed10e32482c1897576f749fa4468a8394bc22f14ab848",
+      "size": 882110
+    },
+    {
+      "path": "bundles/loginbonus/normal",
+      "bundleName": "loginbonus/normal",
+      "sha256": "32e53ce0aac4da62e6b40668e9dc1160d9fe23c35c8df97483157f8a8f110076",
+      "size": 5569451
+    }
+  ],
+  "bundleBytes": 163842638
+}
