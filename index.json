@@ -3,7 +3,7 @@
   "name": "untitled-loginbonus",
   "kind": "loginbonus",
   "assetVersion": "7.1.0.95",
-  "updatedAt": "2026-11-28T14:12:40.184062+00:00",
+  "updatedAt": "2026-12-08T03:14:53.740246+09:00",
   "bundleCount": 141,
   "fileCount": 284,
   "totalBytes": 960840144,
@@ -1977,20 +1977,22 @@
       "height": 1440
     },
     {
-      "path": "event/sanrio_collab_2023/bg.png",
+      "path": "event/sanrio_collab_2023/bg-2.png",
       "bundleName": "loginbonus/event/sanrio_collab_2023",
       "sha256": "459b14942cb95892e43de64c724800e4de5f8d9269a22b0d914cb8fc62f384a6",
       "size": 2300224,
       "width": 2338,
-      "height": 1440
+      "height": 1440,
+      "sourceName": "bg"
     },
     {
-      "path": "event/sanrio_collab_2023/bg-2.png",
+      "path": "event/sanrio_collab_2023/bg.png",
       "bundleName": "loginbonus/event/sanrio_collab_2023",
       "sha256": "29aebfe0f665a9892e5a57947f99b56436b8726c7555bfc1673b975030512b18",
       "size": 2300511,
       "width": 2338,
-      "height": 1440
+      "height": 1440,
+      "sourceName": "bg-2"
     },
     {
       "path": "event/sanrio_collab_2026/bg.png",
